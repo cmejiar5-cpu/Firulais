@@ -18,7 +18,7 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Guion y mapas siguen siendo propuestas pendientes de revisión; la regla de combate sin enemigos vivos sí está aprobada.
 - El significado del pañuelo, identidad del silbato, destino C.H., manipulación del registro y verdad de la separación familiar siguen sin decidirse.
 - Guía ambiental v0.2: `visual-bible/environment-style-guide.md`; escenarios 3D estilizados/semi-realistas, detalle ambiental, profundidad por capas, luz atmosférica y narrativa ambiental. Dirección visual de props industriales aprobada mediante la lámina aportada por el usuario el 2026-12-05: cinta transportadora, rejilla/compuerta, charco/filtración, tuberías y plataforma móvil.
-- La dirección visual ambiental de la lámina de props industriales está aprobada como estándar. El lote OB-04, OB-05, OB-06, OB-07 y OB-11 cuenta con fichas visuales/funcionales v1.0 para aprobación en `docs/game-design/mundo-01-fichas-finales-props-industriales-02.md`; aún no son modelos 3D producidos ni assets integrados. No hay storyboard final.
+- La dirección visual ambiental de la lámina de props industriales está aprobada como estándar. El usuario aprobó OB-05, OB-06, OB-07 y OB-11. OB-04 quedó pendiente de corrección y se revisó en v1.1 para ajustarla estrictamente a la cinta de la referencia aportada por el usuario (panel superior izquierdo de “Props Industriales del Terminal Abandonado”). La ficha actualizada está en `docs/game-design/mundo-01-fichas-finales-props-industriales-02.md`; OB-04 espera aprobación explícita. Las fichas no equivalen a modelos 3D producidos ni assets integrados. No hay storyboard final.
 
 ## Decisiones aprobadas
 - Nombre de trabajo: Firulais Manía.
@@ -89,6 +89,6 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - La lámina aprobada fija el estándar visual de los escenarios y props; no autoriza modificar la ficha FM-P01 ni inventar personajes.
 
 ## Próximo paso exacto
-1. Obtener aprobación o correcciones concretas del lote OB-04, OB-05, OB-06, OB-07 y OB-11, documentado en `docs/game-design/mundo-01-fichas-finales-props-industriales-02.md`.
+1. Obtener aprobación explícita de la versión corregida OB-04, que debe seguir fielmente la cinta transportadora de la referencia del usuario.
 2. Preparar el siguiente lote final de props y mecanismos de Mundo 1 siguiendo la misma lámina aprobada; no hacer imágenes de prueba.
 3. Cerrar el bloque N01–N03 y continuar con storyboard, respetando FM-P01 y la regla de cero enemigos vivos en Mundo 1.
