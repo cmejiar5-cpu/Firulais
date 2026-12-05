@@ -115,8 +115,15 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - Se actualizaron `docs/historia/mundo-01-terminal-guion-completo.md` y `docs/game-design/mundo-01-mapa-maestro-y-layouts.md` para separar el clímax y la escena postcréditos.
 - Estado: propuesta v0.1 pendiente de aprobación del usuario; no es gameplay implementado, arte ni assets finales.
 
+## Fichas técnicas de daño y contrajuego — propuesta v0.1
+- Nuevo documento: `docs/game-design/mundo-01-fichas-tecnicas-dano-contrajuego-8-familias.md`.
+- Define por familia F1–F8 estados dañinos, señales, contrajuego, parámetros iniciales de daño/ciclos, recuperación e implicaciones sobre fichas anteriores.
+- Propone escala de balance de 100 puntos de salud; impactos de 8/12/16 puntos, invulnerabilidad de referencia 0,9 s y tiempos de aviso graduales. Son valores iniciales de diseño, no parámetros implementados ni aprobados.
+- Resuelve el conflicto de fichas antiguas: OB-02 añade daño al empuje; OB-03B puede golpear; OB-04 amenaza mediante carga transportada que cae (no rodillos); OB-05 sigue abriendo de forma segura y F4 dañina se expresa en portón móvil OB-10; OB-06 no daña por contacto y F5 daña por corriente/caída; OB-07 descarga cíclica dañina; OB-08 carga que cae; OB-11 golpe lateral anunciado. T-?7 permanece segura y protegida.
+- Estado: propuesta pendiente de aprobación. No se modificaron fichas antiguas, arte ni código en esta entrega.
+
 ## Próximo paso exacto
-1. Obtener aprobación o correcciones de la matriz N01–N10 de obstáculos, daño, contrajuego y avance narrativo.
-2. Definir el inventario concreto de ayudas/herramientas sin compras forzadas y preparar fichas técnicas de daño para F1–F8.
+1. Obtener aprobación o correcciones de la matriz N01–N10 y de las fichas técnicas de daño/contrajuego F1–F8.
+2. Definir el inventario concreto de ayudas/herramientas sin compras forzadas y su forma de obtención.
 3. Diseñar en un paquete separado la escena postcréditos y el enemigo que será relevante en Mundo 2.
 4. Mantener mecanismos y props narrativos separados; no aumentar las familias de obstáculos. Respetar FM-P01 y la regla de cero enemigos vivos combatibles en Mundo 1.
