@@ -13,9 +13,11 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - No se han autorizado despliegues ni gastos externos.
 - Biblia narrativa maestra v0.1: `docs/historia/biblia-narrativa-maestra.md`.
 - Guion del Mundo 1 v0.1: `docs/historia/mundo-01-terminal-guion-completo.md`. Incluye introducción cinematográfica, diez niveles con secuencia y diálogos, diez pistas progresivas, cierres, ganchos, necesidades de mapa, zonas, elementos interactivos, audio y criterios de aceptación.
-- El guion del Mundo 1 es una propuesta de trabajo, no canon aprobado. El significado del pañuelo, la identidad del silbato, el destino C.H., la manipulación del registro y la verdad de la separación familiar siguen sin decidirse.
+- Mapa maestro y diez layouts laterales v0.1: `docs/game-design/mundo-01-mapa-maestro-y-layouts.md`. Incluye conexiones entre zonas, diagramas de recorrido de cada nivel, leyenda, ubicación de pistas, mecanismos, peligros y reglas de legibilidad.
+- Guion y mapas son propuestas de trabajo pendientes de revisión/aprobación, no especificaciones finales.
+- El significado del pañuelo, la identidad del silbato, el destino C.H., la manipulación del registro y la verdad de la separación familiar siguen sin decidirse.
 - Guía de escenarios: `visual-bible/environment-style-guide.md`. Registra el estilo ambiental que el usuario indicó que le gusta: entornos 3D estilizados/semi-realistas, detallados, con profundidad por capas, luz atmosférica y narrativa ambiental.
-- Mapas maestros y layouts laterales de los diez niveles aún no dibujados.
+- No existen todavía fichas aprobadas de enemigos, obstáculos y mecanismos ni storyboard final.
 
 ## Decisiones aprobadas
 - Nombre de trabajo: Firulais Manía.
@@ -50,6 +52,12 @@ El borrador v0.1 propone que Firulais descubra registros fragmentados de un tras
 - N09 Dos pruebas y una contradicción.
 - N10 La última salida.
 
+### Diseño espacial v0.1
+- Zonas conectadas: andén principal, sala de equipajes, almacén, mantenimiento inferior, archivo auxiliar, patio de servicio, archivo de carga, patio de buses/despacho, sala de investigación y plataforma antigua.
+- El documento de layouts contiene un mapa maestro de conexiones y esquemas laterales N01–N10.
+- Los símbolos del mapa son funciones espaciales, no arte final. Los peligros son ambientales provisionales; no hay enemigos con diseño aprobado.
+- Los mapas deben validarse en bloque gris antes de producir arte detallado.
+
 ## Mundos propuestos
 1. La terminal de los olvidados.
 2. El mercado de los mil olores.
@@ -79,7 +87,7 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 
 ## Próximo paso exacto
 1. Revisar con el usuario el guion v0.1 del Mundo 1 y aprobar/corregir el arco y las pistas.
-2. En paralelo, elaborar el mapa maestro de la terminal y diez layouts laterales N01–N10; cada pista debe tener ubicación concreta.
-3. Diseñar fichas de obstáculos/enemigos y guía ambiental del mundo.
+2. Validar el mapa maestro y los diez layouts; ajustar rutas, dificultad, checkpoints y pistas.
+3. Diseñar fichas técnicas de obstáculos, mecanismos y enemigos (si se requieren) sin inventar diseños de personajes no aprobados.
 4. Preparar storyboard de introducción y escenas.
 5. Actualizar este resumen con decisiones aprobadas; no convertir propuestas en canon sin confirmación.
