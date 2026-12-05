@@ -1,7 +1,7 @@
 # Dirección visual de escenarios — Firulais Manía
 
-**Versión:** 0.1  
-**Estado:** referencia de estilo aprobada por preferencia del usuario; aplicación concreta pendiente de diseño y validación.
+**Versión:** 0.2  
+**Estado:** dirección visual ambiental aprobada por el usuario el 2026-12-05; aplicar como estándar de diseño para los escenarios y props del proyecto.
 
 ## Referencia aportada
 
@@ -20,6 +20,18 @@ La referencia es para estudiar el tratamiento de los escenarios. No constituye a
 - Materiales y objetos con desgaste, uso y señales de historia.
 - Densidad ambiental controlada: puestos, estructuras, lonas, carteles, cajas, vehículos, mobiliario, vegetación y utilería que ayuden a contar dónde está el jugador.
 - Identidad cromática y ambiental propia para cada mundo.
+
+## Referencia visual aprobada: props industriales de la terminal
+
+El usuario aprobó como referencia principal la lámina **“Props Industriales del Terminal Abandonado”** (imagen aportada el 2026-12-05). La lámina reúne cinco elementos: cinta transportadora, rejilla/compuerta, charco/filtración, tuberías y plataforma móvil. Su tratamiento visual fija el estándar para los diseños ambientales siguientes:
+
+- Render 3D estilizado-semi-realista, con lectura de objeto clara y materiales industriales usados.
+- Metal oxidado, pintura amarilla de seguridad desgastada, concreto agrietado, humedad, agua reflectante y suciedad acumulada.
+- Iluminación natural cálida, contraste cinematográfico y profundidad ambiental de terminal abandonada.
+- Props presentados con encuadre limpio y escala comprensible; el desgaste debe reforzar la historia sin ensuciar la lectura funcional.
+- La lámina es referencia de dirección y calidad, no una hoja de sprites ni un conjunto de modelos ya producidos.
+
+**Regla de producción:** avanzar directamente a propuestas visuales finales para aprobación. No generar rondas de pruebas, variantes exploratorias ni imágenes intermedias por iniciativa propia. No consumir créditos de generación para validar detalles menores. Agrupar los diseños por lotes coherentes y presentarlos como entregables de aprobación. La generación adicional de imágenes requiere una necesidad real del entregable y no debe repetirse para experimentar.
 
 ## Relación con la dirección artística existente
 
