@@ -3,7 +3,7 @@
 **Documento vivo y reutilizable.** Versión 1.0  
 **Proyecto piloto:** Firulais Manía  
 **Proceso piloto:** FM-AN01 — correr y saltar  
-**Estado:** flujo definido; extracción preliminar de 16 fotogramas realizada; limpieza pendiente.
+**Estado:** 16 fotogramas extraídos y limpiados preliminarmente; revisión visual humana pendiente.
 
 ## Objetivo
 
@@ -84,14 +84,15 @@ flowchart TD
 | Transparencia alfa real | No verificada |
 | Comparación Flow / OpenAI / Gemini | Pendiente |
 | Extracción inicial de 16 frames | Realizada, versión preliminar 425×208 px |
-| Limpieza de líneas de cuadrícula y fondo | Pendiente |
-| Transparencia alfa real | No disponible en la fuente; pendiente de limpieza |
+| Frames normalizados con transparencia | Realizado, 512×384 px, v1 |
+| Limpieza preliminar de fondo y artefactos | Realizada con segmentación asistida; revisar bordes |
+| Transparencia alfa | Generada en los 16 PNG; requiere control de calidad en bordes |
 | Spritesheet final | Pendiente |
 | Integración en Godot/PWA | Pendiente |
 
 ### Siguiente acción exacta
 
-Limpiar los 16 recortes preliminares: retirar líneas de división y fondo sin dañar el contorno; revisar escala, encuadre y continuidad. Después generar referencias limpias para la comparación Flow / OpenAI / Gemini.
+Revisar visualmente los 16 PNG limpiados, especialmente contornos de pelo, patas y pañuelo. Si se aprueban, preparar imágenes de referencia para comparar Flow / OpenAI / Gemini.
 
 ## Plantilla para futuros juegos
 
@@ -121,3 +122,17 @@ Conservar el flujo general y registrar cualquier cambio como una nueva versión 
 **Paquete de trabajo local:** `FM-AN01_frames_extracted_v1.zip` (16 PNG, hoja de contacto y README).
 
 **Siguiente paso exacto:** limpiar fondo y artefactos de cuadrícula de los 16 recortes; verificar canal alfa y consistencia de escala antes de generar la spritesheet.
+
+
+### Paso completado: limpieza preliminar y normalización (2026-12-05)
+
+- Se procesaron los 16 recortes individuales.
+- Se aplicó segmentación asistida para separar personaje y fondo.
+- Se generó canal alfa en cada PNG.
+- Cada frame se normalizó a un lienzo transparente de 512×384 px, con personaje centrado y apoyado cerca de la base.
+- Se generó hoja de contacto para inspección visual.
+- Resultado: versión experimental v1; requiere aprobación humana de bordes y continuidad. La segmentación automática puede haber eliminado o suavizado algunos detalles finos del pelaje y conservar residuos de polvo/sombra.
+
+**Archivos de trabajo:** `FM-AN01_cleaned_frames_v1.zip` y `FM-AN01_cleaned_contact_sheet_v1.png`.
+
+**Siguiente acción exacta:** revisar la hoja de contacto y aprobar o solicitar correcciones puntuales. Después preparar el paquete de referencias comunes para Flow, OpenAI y Gemini.
