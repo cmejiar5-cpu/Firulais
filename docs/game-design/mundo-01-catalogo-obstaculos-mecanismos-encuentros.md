@@ -1,8 +1,18 @@
 # Mundo 1 — Catálogo de obstáculos, mecanismos y encuentros
-## Diseño funcional y guía para fichas visuales — borrador 0.1
+## Diseño funcional y guía para fichas visuales — borrador 0.2
 
-**Estado:** propuesta para revisión. Ningún elemento de este catálogo está aprobado para arte final o implementación.  
+**Estado:** propuesta funcional revisada con una decisión expresa del usuario. Los conceptos ambientales siguen pendientes de fichas visuales/técnicas y aprobación individual.  
 **Se deriva de:** guion `docs/historia/mundo-01-terminal-guion-completo.md` y layouts `docs/game-design/mundo-01-mapa-maestro-y-layouts.md`.
+
+## Decisión aprobada por el usuario: combate del Mundo 1
+
+**Opción A — No habrá enemigos vivos en el Mundo 1.**
+
+- Firulais usará el ladrido/ataque de forma contextual contra objetos, barreras y mecanismos.
+- No habrá enemigos orgánicos ni encuentros de entrenamiento contra criaturas en este mundo.
+- No se diseñarán enemigos vivos para los diez niveles de la terminal.
+- El aprendizaje de ataque se hará con objetos rompibles o mecanismos vulnerables, sin convertirlos en personajes.
+- Esta decisión se limita al Mundo 1; no determina cómo será el combate de los mundos posteriores.
 
 ## 1. Principios de diseño
 
@@ -11,15 +21,17 @@
 3. Ningún elemento debe ocultar la pista narrativa principal ni forzar a leer durante una acción de precisión.
 4. La variedad se consigue cambiando combinaciones y contexto, no acumulando peligros arbitrarios.
 5. La dificultad aumenta por combinación, ritmo y presión espacial, no por daño inevitable.
-6. Las animaciones disponibles de Firulais (correr, saltar, ladrar/ataque, esquiva, recibir daño, olfatear) deben tener un uso claro; no se asume que estén ya integradas.
+6. Las animaciones de Firulais (correr, saltar, ladrar/ataque, esquiva, recibir daño, olfatear) deben tener un uso claro; no se asume que estén ya integradas.
 7. Los elementos de fondo no colisionan salvo que estén identificados como parte jugable.
-8. El lenguaje visual de escenarios sigue `visual-bible/environment-style-guide.md`: 3D estilizado/semi-realista, riqueza ambiental, profundidad por capas, iluminación atmosférica y desgaste.
+8. El lenguaje visual sigue `visual-bible/environment-style-guide.md`: escenarios 3D estilizados/semi-realistas, riqueza ambiental, profundidad por capas, iluminación atmosférica y desgaste.
+9. **No introducir enemigos vivos en ningún nivel del Mundo 1.**
 
 ## 2. Estados y clasificación
 
-- **Propuesta funcional:** concepto de jugabilidad que puede evaluarse.
-- **Diseño visual pendiente:** no se define todavía su apariencia final.
-- **Aprobado:** solo después de confirmación expresa del usuario y ficha visual/técnica coherente.
+- **Decisión aprobada:** no hay enemigos vivos; ataque contextual contra objetos y mecanismos.
+- **Propuesta funcional:** concepto de obstáculo o mecanismo aún por evaluar.
+- **Diseño visual/técnico pendiente:** no se define todavía su apariencia final, dimensiones, colisión o parámetros.
+- **Aprobado para producción:** solo después de confirmar ficha visual/técnica coherente.
 
 Este catálogo no crea personajes nuevos ni modifica los diseños del elenco. Las imágenes de referencia de conjunto en `visual-bible/character-lineup/` son la fuente del elenco; no se deben sustituir por animales genéricos generados.
 
@@ -32,117 +44,139 @@ Este catálogo no crea personajes nuevos ni modifica los diseños del elenco. La
 - **Función:** obstáculo fijo de baja altura para enseñar salto y lectura del suelo.
 - **Comportamiento:** permanece inmóvil; no daña por sí solo. Puede bloquear parcialmente el paso.
 - **Aviso visual:** silueta separada del fondo, sombra de contacto y espacio suficiente para ver el borde.
-- **Respuesta del jugador:** saltar o rodear.
+- **Respuesta:** saltar o rodear.
 - **Variantes:** maleta individual, dos maletas escalonadas, equipaje sobre banco.
-- **Riesgo de diseño:** evitar pilas con silueta confusa o que parezcan plataformas transitables si no lo son.
-- **Ficha técnica pendiente:** dimensiones, collider, altura de salto mínima, material y sonido al rozar.
+- **Pendiente:** dimensiones, collider, altura mínima de salto, material y sonido.
 
 ### OB-02 — Carrito de equipaje rodante
 - **Aparece:** N02, N03, N06.
 - **Función:** obstáculo móvil que enseña observación de ciclos.
-- **Comportamiento:** recorre un tramo corto entre dos topes; pausa visible antes de invertir dirección.
+- **Comportamiento:** recorre un tramo corto entre topes; pausa visible antes de invertir dirección.
 - **Aviso:** ruedas giran y emiten sonido metálico antes de moverse.
 - **Respuesta:** esperar, saltar o usar cobertura.
-- **Variantes:** carrito vacío (rápido) y carrito cargado (lento, mayor volumen).
-- **Regla:** no perseguir al jugador ni cambiar de dirección de forma impredecible.
-- **Ficha técnica pendiente:** velocidad, aceleración, distancia, pausa, daño/retroceso y frecuencia.
+- **Variantes:** carrito vacío (rápido) y cargado (lento, mayor volumen).
+- **Regla:** no persigue al jugador ni cambia de dirección impredeciblemente.
+- **Pendiente:** velocidad, aceleración, distancia, pausa, daño/retroceso y frecuencia.
 
 ### OB-03 — Caja deslizante en rampa
 - **Aparece:** N03, N10.
 - **Función:** obstáculo móvil con patrón de ida y vuelta.
-- **Comportamiento:** cae o se desliza por una rampa tras un aviso breve; termina en una zona de detención clara.
-- **Aviso:** vibración, crujido y polvo antes de iniciar el movimiento.
-- **Respuesta:** salir del carril, saltar una caja pequeña o esperar el ciclo.
-- **Variantes:** caja pequeña y rápida; caja grande y lenta que cambia el espacio disponible.
-- **Regla:** nunca iniciar el movimiento fuera de cámara.
-- **Ficha técnica pendiente:** masa visual, velocidad, daño, tiempo de aviso y destrucción sí/no.
+- **Comportamiento:** cae o se desliza por una rampa tras aviso; termina en zona de detención clara.
+- **Aviso:** vibración, crujido y polvo.
+- **Respuesta:** salir del carril, saltar una caja pequeña o esperar.
+- **Variantes:** caja pequeña/rápida y grande/lenta.
+- **Regla:** nunca inicia movimiento fuera de cámara.
+- **Pendiente:** velocidad, daño, aviso y posibilidad de destrucción.
 
 ### OB-04 — Cinta transportadora detenida/activa
 - **Aparece:** N02.
-- **Función:** modificar el movimiento horizontal y ofrecer una pequeña sección de precisión.
-- **Comportamiento:** segmentos activos mueven a Firulais en una dirección; segmentos apagados son suelo normal.
-- **Aviso:** flechas pintadas, vibración y sonido de motor.
-- **Respuesta:** avanzar con el movimiento, saltar entre segmentos o esperar apagado.
-- **Regla:** la dirección debe leerse sin depender de texto.
-- **Ficha técnica pendiente:** fuerza de arrastre, longitud, ciclo y fricción.
+- **Función:** modifica movimiento horizontal.
+- **Comportamiento:** segmentos activos mueven a Firulais; apagados son suelo normal.
+- **Aviso:** flechas pintadas, vibración y motor.
+- **Respuesta:** avanzar con el movimiento, saltar entre segmentos o esperar.
+- **Pendiente:** fuerza, longitud, ciclo y fricción.
 
 ### OB-05 — Rejilla/compuerta de mantenimiento
 - **Aparece:** N03–N04.
 - **Función:** transición vertical y bloqueo de ruta.
-- **Comportamiento:** abre con palanca o mecanismo; no se cierra sobre el jugador.
-- **Aviso:** luces mecánicas, vibración y sonido de pestillo.
-- **Respuesta:** activar M y cruzar.
-- **Ficha técnica pendiente:** tiempo de apertura, estado persistente, collider y animación.
+- **Comportamiento:** abre con palanca; no se cierra sobre el jugador.
+- **Aviso:** luces mecánicas, vibración y pestillo.
+- **Pendiente:** tiempo de apertura, persistencia, collider y animación.
 
 ### OB-06 — Filtración y charco
 - **Aparece:** N04, N08.
-- **Función:** diferenciar suelo seguro, resbaladizo y zona profunda.
-- **Comportamiento:** el charco pequeño reduce tracción; el profundo ralentiza o fuerza una ruta elevada. No debe matar instantáneamente.
-- **Aviso:** reflejo, goteo, ondas y borde claramente iluminado.
+- **Función:** diferencia suelo seguro, resbaladizo y zona profunda.
+- **Comportamiento:** charco pequeño reduce tracción; profundo ralentiza o fuerza ruta elevada. No mata instantáneamente.
+- **Aviso:** reflejo, goteo, ondas y borde iluminado.
 - **Respuesta:** saltar, rodear o usar plataforma.
-- **Variantes:** goteo constante, canaleta desbordada, charco creciente durante lluvia.
-- **Ficha técnica pendiente:** fricción, velocidad, profundidad, duración y efecto sobre salto.
+- **Pendiente:** fricción, velocidad, profundidad, duración y efecto sobre salto.
 
 ### OB-07 — Tubería de vapor/agua
 - **Aparece:** N04.
 - **Función:** obstáculo rítmico temporizado.
-- **Comportamiento:** emite una ráfaga por ciclos; el ciclo tiene pausa suficiente para cruzar.
-- **Aviso:** silbido ascendente, vibración y condensación antes de la descarga.
+- **Comportamiento:** emite ráfaga por ciclos con pausa suficiente para cruzar.
+- **Aviso:** silbido ascendente, vibración y condensación.
 - **Respuesta:** esperar ventana segura o usar cobertura.
-- **Regla:** no colocar texto/pista dentro del tramo de cruce.
-- **Ficha técnica pendiente:** duración de aviso, emisión, pausa, alcance y daño/retroceso.
+- **Regla:** no colocar texto/pista en el tramo de cruce.
+- **Pendiente:** aviso, emisión, pausa, alcance y efecto.
 
 ### OB-08 — Estantería inestable
 - **Aparece:** N03, N05, N07.
-- **Función:** peligro contextual que modifica el espacio y genera tensión.
-- **Comportamiento:** tiembla si el jugador golpea o activa un mecanismo cercano; puede dejar caer objetos pequeños en un área marcada.
-- **Aviso:** chirrido, polvo y movimiento visible.
-- **Respuesta:** retirarse del área, usar cobertura o activar desde otro ángulo.
-- **Regla:** no colapsar sin interacción/aviso; nunca destruir una pista obligatoria.
-- **Ficha técnica pendiente:** zona de caída, activador, daño y recuperación.
+- **Función:** peligro contextual que modifica el espacio.
+- **Comportamiento:** tiembla si el jugador golpea o activa mecanismo cercano; puede dejar caer objetos pequeños en área marcada.
+- **Aviso:** chirrido, polvo y movimiento.
+- **Respuesta:** retirarse, usar cobertura o activar desde otro ángulo.
+- **Regla:** no colapsa sin aviso ni destruye pista obligatoria.
+- **Pendiente:** zona de caída, activador, efecto y recuperación.
 
-### OB-09 — Charco de lluvia con corriente de agua
+### OB-09 — Charco de lluvia con corriente
 - **Aparece:** N08.
-- **Función:** añadir presión de recorrido en la persecución.
+- **Función:** presión de recorrido durante persecución ambiental.
 - **Comportamiento:** corriente superficial empuja objetos ligeros y modifica el paso; Firulais conserva control.
-- **Aviso:** hojas y papeles se desplazan antes de que la corriente alcance la ruta.
-- **Respuesta:** usar plataforma, saltar o aprovechar un intervalo.
-- **Regla:** el flujo no arrastra al jugador fuera de cámara ni impide recuperar control.
-- **Ficha técnica pendiente:** fuerza, duración, dirección y recuperación.
+- **Aviso:** hojas y papeles se desplazan antes de que llegue la corriente.
+- **Respuesta:** usar plataforma, saltar o aprovechar intervalo.
+- **Pendiente:** fuerza, duración, dirección y recuperación.
 
 ### OB-10 — Puerta/portón de embarque
 - **Aparece:** N01, N05, N07, N10.
-- **Función:** cerrar una sección y dar sentido a la exploración de mecanismos.
-- **Comportamiento:** abre mediante llave, código o dos interruptores.
-- **Aviso:** señalización de acceso, mecanismo visible y estado bloqueado/desbloqueado legible.
-- **Respuesta:** resolver el objetivo asociado.
-- **Ficha técnica pendiente:** tipo de apertura, persistencia y transición de cámara.
+- **Función:** cerrar sección y dar sentido a la exploración.
+- **Comportamiento:** abre mediante llave, código o interruptores.
+- **Aviso:** señalización, mecanismo visible y estado legible.
+- **Pendiente:** tipo de apertura, persistencia y transición de cámara.
 
 ### OB-11 — Plataforma metálica móvil
 - **Aparece:** N04, N06, N10.
 - **Función:** plataforma de salto con trayectoria fija.
-- **Comportamiento:** recorre un carril corto, espera en ambos extremos y no cambia su patrón.
-- **Aviso:** motor, luces de estado y riel visible.
-- **Respuesta:** subir en la ventana segura y saltar al destino.
-- **Ficha técnica pendiente:** velocidad, espera, capacidad, caída y checkpoint asociado.
+- **Comportamiento:** recorre carril corto, espera en extremos y mantiene patrón.
+- **Aviso:** motor, luces y riel visible.
+- **Respuesta:** subir en ventana segura y saltar al destino.
+- **Pendiente:** velocidad, espera, capacidad, caída y checkpoint.
 
-### OB-12 — Panel de rutas/documentos interactivo
+### OB-12 — Panel de rutas/documentos
 - **Aparece:** N07–N09.
-- **Función:** obstáculo cognitivo/puzle, no peligro físico.
-- **Comportamiento:** el jugador coloca fragmentos, compara sellos y activa un mecanismo cuando la secuencia es correcta.
-- **Aviso:** ranuras, marcas y respuesta audiovisual al colocar una pieza.
+- **Función:** puzle cognitivo, no peligro físico.
+- **Comportamiento:** colocar fragmentos, comparar sellos y activar mecanismo al completar secuencia.
+- **Aviso:** ranuras, marcas y feedback audiovisual.
 - **Respuesta:** observar, comparar y probar combinaciones.
-- **Regla:** usar símbolos y códigos grandes; accesibilidad para pantalla pequeña; pistas opcionales si el jugador se atasca.
-- **Ficha técnica pendiente:** número de piezas, solución, feedback y sistema de ayuda.
+- **Regla:** símbolos y códigos grandes; legibilidad en pantalla pequeña; pistas opcionales.
+- **Pendiente:** piezas, solución, feedback y ayuda.
 
 ---
 
-## 4. Mecanismos y objetos interactivos
+## 4. Ataque contextual de Firulais — sin enemigos vivos
+
+El ataque/ladrido es una interacción con el entorno, no un ataque contra criaturas.
+
+### AC-01 — Barrera de madera debilitada
+- **Nivel:** N03 (propuesta prioritaria).
+- **Función:** enseñar el ataque de forma segura.
+- **Interacción:** el jugador se acerca a una barrera marcada por grietas; usa ataque contextual. Tras uno o varios impactos claramente indicados, la barrera se rompe y abre el paso.
+- **Feedback:** astillas, vibración breve y sonido de madera; sin daño ni reacción de personaje.
+- **Regla:** no permitir atacar cualquier utilería decorativa; solo objetos identificados como interactivos.
+
+### AC-02 — Pestillo metálico resonante
+- **Nivel:** N06 o N10 (propuesta).
+- **Función:** aplicar el ataque a un mecanismo, no para destruirlo sino para hacerlo vibrar y liberar un pestillo atascado.
+- **Interacción:** ladrido/impacto contextual frente a una pieza con resonancia visual; el pestillo se desplaza y habilita palanca o puerta.
+- **Feedback:** onda de vibración, sonido metálico y cambio de estado.
+- **Regla:** no requiere fuerza realista ni convierte el ladrido en un poder mágico; es una solución caricaturesca del mundo.
+
+### AC-03 — Caja de archivo frágil
+- **Nivel:** N03 o N07 (opcional).
+- **Función:** revelar un objeto escondido o abrir un contenedor secundario.
+- **Interacción:** ataque contextual rompe solo la caja marcada; la pista narrativa obligatoria no puede quedar dañada.
+- **Regla:** documentos importantes se recuperan intactos.
+
+**Control de diseño:** limitar el ataque a objetos expresamente marcados por grietas, brillo, sonido o señal contextual. Mantener la misma animación aprobada FM-AN04 cuando se integre; no inventar una animación distinta sin autorización.
+
+---
+
+## 5. Mecanismos y objetos interactivos
 
 | ID | Nombre | Niveles | Acción | Resultado | Estado |
 |---|---|---|---|---|---|
 | ME-01 | Palanca de mantenimiento | N04 | Interactuar | Abre acceso al archivo auxiliar | Propuesta |
-| ME-02 | Interruptor de patio | N06 | Activar en secuencia | Cambia barreras/plataformas | Propuesta |
+| ME-02 | Interruptores de patio | N06 | Activar secuencia | Cambia barreras/plataformas | Propuesta |
 | ME-03 | Caja de herramientas | N06 | Abrir tras activar mecanismos | Recupera llave T-17 | Propuesta |
 | ME-04 | Cerradura T-17 | N07 | Introducir/seleccionar código | Abre cajón de archivo | Propuesta |
 | ME-05 | Mesa de fragmentos | N07 | Ordenar tres piezas | Reconstruye manifiesto parcial | Propuesta |
@@ -152,93 +186,70 @@ Este catálogo no crea personajes nuevos ni modifica los diseños del elenco. La
 | ME-09 | Compartimento olfativo | N10 | Usar rastreo | Encuentra libro/hoja de salidas | Propuesta |
 
 ### Reglas para mecanismos
-- La interacción se realiza desde una zona estable y segura.
-- El estado de cada mecanismo se comunica con animación, sonido y cambio visual.
+- Interacción desde zona estable y segura.
+- Estado comunicado con animación, sonido y cambio visual.
 - No exigir precisión de píxel en pantallas táctiles.
-- Los mecanismos narrativos obligatorios no pueden ocultarse detrás de una ruta opcional.
-- Si un mecanismo requiere Michi, primero validar la ficha oficial y la lógica de cooperación; no definir aquí su apariencia.
+- Mecanismos narrativos obligatorios no se ocultan detrás de rutas opcionales.
+- Si un mecanismo requiere Michi, validar primero su ficha oficial y lógica de cooperación.
 
 ---
 
-## 5. Encuentros con enemigos — propuesta funcional, sin diseños aprobados
+## 6. Distribución por nivel — sin enemigos vivos
 
-### Límite de canon y personajes
-El elenco oficial de referencia incluye a Firulais, Michi, Don Guau, Palomo, El Tuerto y una figura misteriosa. El Tuerto pertenece a la línea narrativa del mercado en los documentos existentes; no se traslada al Mundo 1 sin revisión de continuidad. La figura del silbato no se revela. No se crea un enemigo con nombre, especie, anatomía, vestuario o historia nuevos en este catálogo.
-
-Por ahora, el Mundo 1 puede funcionar con desafíos ambientales y mecanismos. Si se confirma que hace falta enseñar el combate antes del Mundo 2, se propone un único **encuentro de prueba no canónico**:
-
-### EN-01 — Encuentro de entrenamiento sin identidad fijada
-- **Aparece:** opción N03 o N10; no colocar en ambos hasta probar ritmo.
-- **Rol:** enseñar ataque FM-AN04 y esquiva FM-AN05, sin añadir un antagonista a la historia.
-- **Identidad visual:** deliberadamente no definida. Usar solo un marcador de bloque gris en el prototipo; no generar imagen ni asignar especie hasta que el usuario apruebe el concepto.
-- **Patrón funcional candidato:** aproximación telegráfica → pausa de preparación → embestida corta → recuperación. El jugador esquiva y responde durante la ventana de recuperación.
-- **Reglas:** una amenaza a la vez; arena despejada; no combinar con caja rodante o vapor en el primer aprendizaje; derrota sin muerte gráfica; reintento rápido.
-- **Narrativa:** no habla, no tiene nombre y no se relaciona con el traslado ni con el silbato.
-- **Aprobación pendiente:** confirmar si el Mundo 1 necesita un enemigo orgánico, un obstáculo mecánico atacable o ningún combate antes del Mundo 2.
-
-**Alternativa recomendada:** enseñar el ladrido/ataque rompiendo una barrera de madera o activando un mecanismo frágil en N03, y reservar el primer enemigo vivo para un mundo posterior. Así no se inventa un personaje enemigo prematuramente.
-
----
-
-## 6. Distribución por nivel
-
-| Nivel | Obstáculos principales | Mecanismos | Encuentro/enemigo | Objetivo de aprendizaje |
+| Nivel | Obstáculos principales | Mecanismos/ataque contextual | Enemigos vivos | Aprendizaje |
 |---|---|---|---|---|
 | N01 | Equipaje atravesado | Placa examinable | Ninguno | Movimiento, salto, interacción |
-| N02 | Carrito, cinta transportadora | Ruta de equipajes | Ninguno | Rastreo, esperar ciclos |
-| N03 | Cajas en rampa, estantería | Rejilla/compuerta | EN-01 opcional o barrera atacable | Esquiva, ataque contextual |
-| N04 | Charcos, vapor, plataformas | Palanca ME-01 | Ninguno | Plataformas y ritmo |
+| N02 | Carrito, cinta transportadora | Rastreo de equipaje | Ninguno | Olfatear y leer ciclos |
+| N03 | Cajas en rampa, estantería | AC-01 barrera de madera; rejilla | Ninguno | Esquiva y ataque contextual |
+| N04 | Charcos, vapor, plataformas | ME-01 palanca | Ninguno | Plataformas y ritmo |
 | N05 | Cajas y estantes | Cooperación con Michi | Ninguno | Puzle cooperativo |
-| N06 | Carrito, plataforma móvil | ME-02/ME-03 | Ninguno | Secuencia de mecanismos |
-| N07 | Archivadores, puerta | ME-04/ME-05 | Ninguno | Investigación y símbolo |
-| N08 | Lluvia, corriente, objetos arrastrados | Tablero ME-06 | Presión ambiental, no enemigo nuevo | Persecución |
+| N06 | Carrito, plataforma móvil | ME-02/03 y AC-02 opcional | Ninguno | Secuencia y ataque a mecanismo |
+| N07 | Archivadores, puerta | ME-04/05; AC-03 opcional | Ninguno | Investigación y símbolo |
+| N08 | Lluvia, corriente, objetos arrastrados | ME-06 | Ninguno | Persecución ambiental |
 | N09 | Acceso a caja de seguridad | ME-07 | Ninguno | Deducción |
-| N10 | Plataformas, cajas y portones | ME-08/ME-09 | EN-01 solo si no se usó en N03; preferible evitar duplicación | Síntesis de habilidades |
+| N10 | Plataformas, cajas y portones | ME-08/09; sin combate | Ninguno | Síntesis de habilidades |
 
 ---
 
-## 7. Fichas visuales a producir
+## 7. Fichas visuales/técnicas a producir
 
-Cada ficha visual/técnica deberá contener:
-- nombre e ID;
-- referencia de escala junto a Firulais (usando solo FM-P01);
+Cada ficha deberá contener:
+- ID y nombre;
+- escala relativa a Firulais, usando FM-P01 como referencia;
 - vistas necesarias;
-- silueta en tamaño de juego;
-- materiales y desgaste;
-- paleta;
-- animaciones/estados;
+- silueta a tamaño de juego;
+- materiales, desgaste y paleta;
+- estados/animaciones;
 - colisión y zona de interacción;
 - comportamiento y temporización;
-- señales visuales/sonoras;
+- señales visuales y sonoras;
 - accesibilidad y contraste;
-- nivel donde aparece;
-- vínculo con pista narrativa;
+- niveles donde aparece;
+- vínculo con la pista narrativa;
 - estado de aprobación.
 
-### Orden recomendado de producción
-1. Bloque gris de OB-01, OB-02 y OB-03 para probar tutorial y lectura.
-2. Bloque gris de OB-06, OB-07 y OB-11 para probar plataformas.
-3. Mecanismos ME-01 a ME-05.
-4. Props narrativos: placa, etiqueta, caja T-17, manifiesto, tablero y hoja de salidas.
-5. Solo después, decidir si EN-01 es necesario y aprobar su identidad visual.
-6. Construir biblioteca modular de terminal (columnas, andenes, lonas, bancos, cajas, equipajes, archivadores, buses, puertas y utilería).
+### Orden recomendado
+1. Bloque gris de OB-01, OB-02 y OB-03.
+2. Bloque gris de OB-06, OB-07 y OB-11.
+3. Prototipo de AC-01 para enseñar ataque sin enemigo vivo.
+4. Mecanismos ME-01 a ME-05.
+5. Props narrativos: placa, etiqueta, caja T-17, manifiesto, tablero y hoja de salidas.
+6. Biblioteca modular de terminal: columnas, andenes, lonas, bancos, equipajes, cajas, archivadores, buses, puertas y utilería.
 
----
+No crear arte de enemigos para este mundo.
 
 ## 8. Riesgos y controles
 
-- **Exceso de detalle ambiental:** mantener la ruta jugable limpia; desenfocar o bajar contraste en el fondo.
-- **Peligros injustos:** avisos visuales y sonoros; no lanzar objetos desde fuera de cámara.
-- **Confusión de colisiones:** marcar claramente qué es suelo, plataforma, fondo y objeto interactivo.
-- **Lectura narrativa interrumpida:** pista en zona segura; congelar presión ambiental durante diálogo.
-- **Repetición:** no reutilizar el mismo patrón sin cambiar contexto o combinación.
-- **Enemigos no aprobados:** no generar imágenes de criaturas o personajes hasta validar su concepto; priorizar bloque gris o peligros ambientales.
-- **Contradicción de canon:** no usar a El Tuerto ni a la figura del silbato como enemigo visible del Mundo 1 sin decisión narrativa expresa.
+- Exceso de detalle ambiental: mantener ruta jugable limpia y reducir contraste del fondo.
+- Peligros injustos: avisos visuales/sonoros; no lanzar objetos desde fuera de cámara.
+- Confusión de colisiones: distinguir suelo, plataforma, fondo e interactivo.
+- Lectura narrativa interrumpida: pista en zona segura; pausar presión durante diálogo.
+- Repetición: variar contexto y combinación.
+- Personajes no aprobados: no generar animales/figuras nuevas.
+- Continuidad: no usar a El Tuerto ni a la figura del silbato como enemigo visible en el Mundo 1.
 
-## 9. Decisiones solicitadas para aprobación
+## 9. Decisiones cerradas y pendientes
 
-1. ¿En Mundo 1 enseñamos combate contra un enemigo vivo, o basta con usar ladrido/ataque contra objetos y mecanismos?
-2. ¿Los obstáculos deben ser mayormente ambientales y mecánicos, como propone este catálogo?
-3. ¿Se conserva la secuencia de diez niveles y la ubicación de las pistas del guion v0.1?
+**Cerrada por decisión del usuario:** opción A, sin enemigos vivos en Mundo 1; ataque contextual contra objetos y mecanismos.
 
-Hasta recibir aprobación, todos los elementos permanecen en estado de propuesta.
+**Pendiente de revisión:** selección final de obstáculos, ubicaciones exactas, parámetros, diseño visual y técnico, y aprobación de cada ficha antes de producción.
