@@ -1,7 +1,7 @@
 # Mundo 1 — La terminal de los olvidados
 ## Guion narrativo y diseño de niveles — borrador 0.1
 
-**Estado:** propuesta de desarrollo para revisión del usuario. No es canon definitivo ni autorización de producción de arte.  
+**Estado:** borrador narrativo para revisión. La decisión de combate sin enemigos vivos en este mundo está aprobada; el resto del guion sigue sujeto a revisión.  
 **Mundo:** 1 de 10  
 **Niveles:** 10  
 **Tono:** aventura familiar, humor físico, misterio progresivo y momentos emotivos.  
@@ -47,8 +47,8 @@ Se introduce en el nivel 5. Es inteligente y sarcástica. Su diseño físico y v
 ### Figura del silbato
 No se muestra con claridad. Se percibe mediante un silbido lejano, una sombra fugaz o una figura fuera de foco. No confirmar que sea el Señor del silbato hasta decidirlo en la biblia general. No diseñar todavía su aspecto.
 
-### Presencias secundarias
-No se introducen personajes nuevos con nombre ni diseños permanentes en este mundo. Las amenazas jugables pueden resolverse inicialmente con peligros ambientales y elementos móviles de la terminal. El catálogo de enemigos debe diseñarse y aprobarse por separado.
+### Presencias secundarias y regla de combate
+No se introducen personajes nuevos con nombre ni diseños permanentes en este mundo. **No habrá enemigos vivos en ninguno de los diez niveles.** Los retos de acción se resuelven con peligros ambientales, objetos móviles y mecanismos de la terminal. El ataque/ladrido de Firulais se usa contextualmente contra objetos o mecanismos expresamente interactivos; no se dirige contra criaturas.
 
 ---
 
@@ -104,7 +104,7 @@ Al pulsar «Comenzar», la cámara desciende hasta la entrada del nivel 1.
 
 ## 4. Guiones de los diez niveles
 
-Cada nivel incluye propósito jugable, desarrollo, diálogos, pista, cierre, gancho y necesidades de mapa. Los nombres de enemigos y objetos son funcionales/provisionales.
+Cada nivel incluye propósito jugable, desarrollo, diálogos, pista, cierre, gancho y necesidades de mapa. Los nombres de obstáculos y objetos son funcionales/provisionales. No hay enemigos vivos en el Mundo 1; el ataque de Firulais se aplica a objetos y mecanismos interactivos.
 
 ### FM-M1-N01 — El andén silencioso
 
@@ -164,7 +164,7 @@ El rastro continúa hacia una zona de carga bloqueada.
 
 ### FM-M1-N03 — Cajas fuera de lugar
 
-**Función:** primer desafío de combate/evitación y lectura de patrones.  
+**Función:** primer desafío de esquiva, lectura de patrones y aprendizaje del ataque contextual contra objetos.  
 **Objetivo jugable:** atravesar el almacén y recuperar una caja que contiene material de archivo.
 
 **Inicio:** el almacén está revuelto. Algunas cajas se deslizan por una rampa inclinada y bloquean el paso. Se oyen golpes detrás de una pila.
@@ -173,7 +173,7 @@ El rastro continúa hacia una zona de carga bloqueada.
 - **Firulais:** «Si esto es una mudanza, llegaron tarde por varios años.»
 - **Firulais (al caer una caja):** «¡Oye! ¡Primero se avisa!»
 
-**Acción:** el jugador esquiva cajas rodantes y aprende el ataque básico contra objetos rompibles o mecanismos de bloqueo. No hay combate contra un personaje nuevo. El desafío puede resolverse con carritos, cajas y una plataforma móvil.
+**Acción:** el jugador esquiva cajas rodantes y aprende el ataque contextual contra una barrera de madera debilitada que bloquea un paso secundario/obligatorio. Firulais la rompe con su ladrido/ataque (FM-AN04); el objeto no es un personaje ni un enemigo. La caja que contiene el código T-?7 debe permanecer intacta y claramente diferenciada.
 
 **Descubrimiento:** una caja de archivo está marcada con el mismo código parcial de la etiqueta del nivel anterior.
 
@@ -187,7 +187,7 @@ Una rejilla del suelo vibra al pasar una corriente de aire.
 
 **Gancho:** explorar el conducto inferior.
 
-**Mapa/arte:** almacén con pilas de cajas, rampa, carritos, rejilla, estanterías y ruta alternativa superior. El peligro debe ser legible y justo.
+**Mapa/arte:** almacén con pilas de cajas, rampa, carritos, rejilla, estanterías, barrera de madera atacable y ruta alternativa superior. La caja con el código T-?7 debe quedar protegida de cualquier ataque. El peligro debe ser legible y justo.
 
 ---
 
