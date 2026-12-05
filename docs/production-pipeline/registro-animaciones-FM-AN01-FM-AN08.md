@@ -1,43 +1,53 @@
 # Registro de animaciones FM-AN01 a FM-AN08
 
-**Fecha de registro:** 2026-12-05  
-**Estado:** ocho pruebas visuales v1 generadas con Google Flow y aprobadas expresamente por el usuario. No están aún integradas al motor ni validadas como spritesheets finales.
+**Fecha:** 2026-12-05  
+**Estado:** ocho clips v1 generados en Google Flow y aprobados expresamente por el usuario. Son pruebas visuales aceptadas; aún no son spritesheets finales ni están integradas al motor.
 
 ## Reglas acordadas
-- FM-P01 es la referencia maestra de identidad visual de Firulais.
-- Una cuadrícula 4×4 de 16 poses sirve como referencia general de movimiento; no se animan los cuadros individualmente.
-- Se genera una secuencia de video por acción con Google Flow, modo Reference-guided video.
-- Desde FM-AN03 se prefiere fondo verde uniforme #00FF00 para facilitar la separación.
-- Chroma-key verde no equivale a transparencia alfa. La extracción y comprobación del canal alfa son tareas posteriores.
-- Conservar clips aprobados como versiones independientes; nunca sobrescribirlos.
-- Aprobación del usuario significa clip de prueba visual aceptado, no recurso listo para integrar.
+- FM-P01 es la referencia de identidad visual.
+- Una cuadrícula general 4×4 de 16 poses guía cada acción; no se generan 16 videos separados.
+- Se usa Google Flow, modo Reference-guided video.
+- Desde FM-AN03 se prefiere fondo chroma-key verde uniforme (#00FF00).
+- El verde no equivale a transparencia alfa: eliminarlo y verificar alfa real después.
+- Conservar videos aprobados como v1; no sobrescribirlos.
+- Separar storyboard, clip generado, frames extraídos y spritesheet final.
+- Solo declarar un recurso listo para juego después de integrarlo y probarlo en motor.
 
-## Registro
-| Código | Acción | Versión | Estado del usuario | Notas |
-|---|---|---:|---|---|
-| FM-AN01 | Carrera | v1 | Aprobada | Primera prueba incluía paisaje; conservada como prueba. |
-| FM-AN02 | Excavación y paso bajo obstáculo | v1 | Aprobada | Excava túnel bajo caja y emerge al otro lado. |
-| FM-AN03 | Salto | v1 | Aprobada | Salto sobre caja baja; fondo verde. |
-| FM-AN04 | Ataque mediante ladrido | v1 | Aprobada | Onda sonora estilizada hacia delante; fondo verde. |
-| FM-AN05 | Esquiva rodando | v1 | Aprobada | Flow produjo voltereta hacia delante con fase aérea; usuario aceptó esta interpretación. |
-| FM-AN06 | Recibir daño | v1 | Aprobada | Impacto caricaturesco, aturdimiento con estrellas y recuperación; sin gore. |
-| FM-AN07 | Victoria y celebración | v1 | Aprobada | Salto/pose de victoria con confeti y estrellas. |
-| FM-AN08 | Reposo y espera (idle) | v1 | Aprobada | Respiración, miradas, orejas, olfateo, sentarse/bostezar y volver a postura de pie. |
+## Estado de aprobación
+| Código | Acción | Versión | Estado |
+|---|---|---:|---|
+| FM-AN01 | Carrera | v1 | Aprobada |
+| FM-AN02 | Excavación y paso bajo obstáculo | v1 | Aprobada |
+| FM-AN03 | Salto | v1 | Aprobada |
+| FM-AN04 | Ataque mediante ladrido | v1 | Aprobada |
+| FM-AN05 | Esquiva rodando / voltereta | v1 | Aprobada |
+| FM-AN06 | Recibir daño | v1 | Aprobada |
+| FM-AN07 | Victoria y celebración | v1 | Aprobada |
+| FM-AN08 | Reposo y espera (idle) | v1 | Aprobada |
+
+## Observaciones por animación
+- **FM-AN01:** primera prueba incluye paisaje campestre; aceptada como prueba v1. En adelante preferir personaje aislado.
+- **FM-AN02:** excavación con paso por túnel bajo una caja y salida al otro lado.
+- **FM-AN03:** salto sobre caja baja; fondo verde.
+- **FM-AN04:** ladrido con ondas sonoras concéntricas hacia delante; fondo verde.
+- **FM-AN05:** Flow produjo voltereta hacia delante con fase aérea; usuario aceptó expresamente esta interpretación como esquiva.
+- **FM-AN06:** impacto caricaturesco, caída/aturdimiento con estrellas y recuperación; sin gore.
+- **FM-AN07:** celebración con salto, confeti/estrellas y pose triunfal.
+- **FM-AN08:** respiración, miradas, orejas, olfateo, sentarse/bostezar y volver a estar de pie. Loop perfecto pendiente de validación.
 
 ## Pendientes técnicos comunes
-1. Consolidar MP4 originales y cuadrículas de referencia en el repositorio.
-2. Guardar prompts y parámetros exactos de Flow cuando estén disponibles.
+1. Transferir MP4 originales y cuadrículas/ficha fuente al repositorio como binarios.
+2. Registrar prompts y parámetros completos de Flow.
 3. Extraer frames individuales.
-4. Eliminar chroma-key y verificar transparencia alfa real.
-5. Revisar bordes de pelaje, orejas, cola, pañuelo y patas.
-6. Separar efectos (onda sónica, estrellas, confeti) cuando convenga.
+4. Eliminar chroma-key y verificar alfa real.
+5. Revisar contornos de pelaje, orejas, cola, pañuelo y patas.
+6. Separar efectos (onda sonora, estrellas, confeti) cuando convenga.
 7. Normalizar tamaño, escala, pivote y orientación.
 8. Crear spritesheets y metadatos.
-9. Integrar al motor y probar ciclos, tiempos y rendimiento.
-10. Versionar recursos sin sobrescribir los clips aprobados.
+9. Integrar en el motor y probar ciclos, tiempos y rendimiento.
 
 ## Próxima animación
-FM-AN09 — Olfatear y rastrear. Propuesta todavía no generada ni aprobada: bajar hocico, olfatear el suelo, seguir un rastro y avanzar con curiosidad.
+FM-AN09 — Olfatear y rastrear. Propuesta sin generar ni aprobar: bajar hocico, olfatear el suelo, seguir un rastro y avanzar con curiosidad.
 
-## Limitación de esta actualización
-Este registro no afirma que los MP4 binarios estén guardados en GitHub. Los clips adjuntos a la conversación deben transferirse como archivos binarios en una carga de assets posterior; no se crean placeholders que aparenten contener videos.
+## Nota sobre assets binarios
+Este registro documenta estados y decisiones. No representa que los MP4 adjuntos ya estén almacenados en GitHub. Se deben cargar los archivos binarios reales; nunca crear placeholders que aparenten contener los videos.
