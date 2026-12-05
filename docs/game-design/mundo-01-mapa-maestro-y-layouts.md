@@ -275,12 +275,13 @@ S ____      #_____^      #____H→       #____ M1
                                     M2 ____ I ____ B ____ E
 ```
 
-- **Ruta principal:** activar M1 y M2, superar obstáculos anunciados, usar rastreo en el compartimento y llegar al libro.
+- **Ruta principal:** activar M1 y M2, superar obstáculos ambientales anunciados, usar rastreo en el compartimento y llegar al libro. El reto final es mecánico/ambiental; no incluye enemigos vivos ni combate contra personajes.
 - **Ruta secundaria R:** atajo opcional que evita un tramo de plataformas, pero exige resolver un mecanismo y no omite la pista obligatoria.
 - **Pista final:** hoja de salidas con traslado de animales, noche de tormenta, T-17 y referencia C. H.; firma/sello ilegible.
 - **Clímax:** la pista se examina en una plataforma amplia con encuadre cinematográfico.
 - **Cierre:** salida elevada que permite una vista de la terminal y transición al mapa del Mundo 2.
 - **No revelar:** no se confirma que Firulais viajara en ese traslado, ni que C. H. sea definitivamente la Casa de las Huellas.
+- **Separación obligatoria:** no incluir sombra, silueta, silbato ni presentación del nuevo enemigo en el layout ni durante el clímax. La presentación sucede únicamente en una escena postcréditos independiente, después de los créditos del mundo.
 
 ---
 
