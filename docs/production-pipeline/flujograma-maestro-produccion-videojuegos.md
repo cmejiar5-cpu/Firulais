@@ -136,3 +136,12 @@ Conservar el flujo general y registrar cualquier cambio como una nueva versión 
 **Archivos de trabajo:** `FM-AN01_cleaned_frames_v1.zip` y `FM-AN01_cleaned_contact_sheet_v1.png`.
 
 **Siguiente acción exacta:** revisar la hoja de contacto y aprobar o solicitar correcciones puntuales. Después preparar el paquete de referencias comunes para Flow, OpenAI y Gemini.
+
+
+## Nuevo caso de uso: FM-AN02 — Excavación
+
+Se documentó la habilidad de excavación como movimiento/interacción con posibles usos tácticos y de exploración. No se clasifica como arma convencional. Ver `docs/production-pipeline/FM-AN02-excavacion.md`.
+
+- Storyboard 4×4 de 16 poses generado.
+- Estado: concepto y storyboard preliminar; no son frames finales.
+- Siguiente: separar fotogramas, revisar consistencia y transparencia, y probar si la excavación resulta legible en cámara lateral.
