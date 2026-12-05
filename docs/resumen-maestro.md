@@ -14,6 +14,8 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - No hay aún extracción final de frames, spritesheets finales ni integración de las nueve animaciones al motor.
 - No existe prototipo jugable integrado.
 - No se han autorizado despliegues ni gastos externos.
+- Se creó `docs/historia/biblia-narrativa-maestra.md`, versión 0.1, como borrador estructural. Separa canon confirmado de propuestas pendientes de aprobación.
+- No existen todavía guiones dialogados completos ni mapas jugables detallados del Mundo 1.
 
 ## Decisiones aprobadas
 - Nombre de trabajo: Firulais Manía.
@@ -25,7 +27,7 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Combate híbrido y dificultad progresiva.
 - La habilidad del jugador debe decidir los combates; mejoras amplían opciones, no sustituyen destreza.
 - La aventura narrativa es un pilar: cada mundo aporta pistas y desarrolla el misterio sin revelar prematuramente la resolución.
-- Cada nivel debe avanzar la historia mediante su cierre narrativo, no limitarse a una pantalla de victoria.
+- **Cada nivel debe avanzar la historia** mediante una pista, descubrimiento, cambio de relación, consecuencia o pregunta nueva; no puede ser relleno narrativo.
 - Respetar estrictamente las fichas oficiales de personajes, empezando por FM-P01. No inventar ni modificar rasgos, anatomía, colores o accesorios establecidos.
 - Monetización híbrida como dirección general; campaña completables sin compras reales.
 - Cosméticos originales; no usar camisetas ni referencias a clubes deportivos reales.
@@ -35,6 +37,16 @@ Perro criollo de pelaje caramelo, hocico/patas crema, ojos grandes, orejas asim�
 
 ## Historia
 Firulais parece abandonado, pero existe un misterio sobre su separación de su familia. El pañuelo guarda un símbolo misterioso. Tono cómico con momentos emotivos. La investigación conduce a La Casa de las Huellas, relacionada con una noche de tormenta, traslado de animales y expediente incompleto. Elenco previsto: Michi, Don Guau, Palomo, El Tuerto y Señor del silbato.
+
+### Biblia narrativa
+Archivo: `docs/historia/biblia-narrativa-maestra.md` (v0.1, borrador).
+- Reúne el canon confirmado y los límites de continuidad.
+- Propone una arquitectura de revelaciones para los diez mundos.
+- Define la ficha obligatoria de cada nivel: objetivo jugable, situación, personajes, pista, interpretación, cierre, gancho y requisitos visuales.
+- Incluye una escalera narrativa provisional de diez niveles para La terminal de los olvidados.
+- **Todas las nuevas funciones narrativas de mundos y niveles son propuestas, no canon aprobado.**
+- Siguen sin decidirse la verdad sobre la separación familiar, el significado del pañuelo, los detalles del traslado, el expediente y la identidad del Señor del silbato.
+- Burropello.art queda como referencia indicada por el usuario; no se deben copiar sus elementos distintivos. No se atribuyen características concretas al sitio que no hayan sido verificadas.
 
 ## Mundos propuestos
 1. La terminal de los olvidados.
@@ -64,7 +76,7 @@ PWA como objetivo. Godot 4.x + GDScript + renderer Compatibility es recomendaci�
 Modelo híbrido como dirección. Propuesta 30 niveles gratuitos/70 desbloqueables no confirmada. Economía y precios provisionales; campaña completables sin compras reales.
 
 ## Restricciones
-No copiar personajes, historia, arte ni mecánicas distintivas de Burro Peyo. No modificar repositorios ajenos. No publicar/desplegar ni contratar servicios sin autorización.
+No copiar personajes, historia, arte ni mecánicas distintivas de Burro Peyo. No modificar repositorios ajenos. No publicar/desplegar ni contratar servicios sin autorización. No presentar propuestas narrativas o visuales como aprobadas.
 
-## Próximo paso
-Planificar la estructura narrativa y jugable del primer mundo, La terminal de los olvidados, con cierres narrativos para sus diez niveles y respetando las fichas de personajes. Con los MP4 originales ya conservados, el siguiente trabajo técnico será extraer y limpiar frames, verificar alfa, crear spritesheets e integrar tras validación.
+## Próximo paso exacto
+Desarrollar y revisar el guion narrativo completo de los diez niveles del Mundo 1, usando la biblia narrativa v0.1 y separando con claridad cada propuesta que requiera aprobación. Para cada nivel, incluir secuencia, diálogos, pista, cierre y gancho, además de necesidades de mapa, enemigos, obstáculos y elementos visuales. Antes de cerrar los guiones, validar la arquitectura del misterio para que las pistas conduzcan a una resolución coherente.
