@@ -100,14 +100,15 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - Estado: presentado para aprobación; no se consideran aprobados hasta confirmación expresa del usuario. No se generaron imágenes exploratorias.
 
 
-## Regla narrativa de cierre e introducción de enemigo — aprobada por el usuario el 2026-12-05
-- El nivel 10 de cada mundo debe cumplir dos funciones: (1) generar el clímax narrativo del mundo, con cierre o transformación del conflicto y un descubrimiento/consecuencia relevante; (2) introducir por primera vez al nuevo enemigo que tendrá relevancia en el mundo siguiente.
-- La introducción del enemigo debe surgir orgánicamente de la historia y funcionar como puente entre mundos, no como una aparición desconectada.
-- Excepción de ejecución para Mundo 1: se mantiene intacta la decisión aprobada de que no habrá enemigos vivos combatibles en ninguno de sus diez niveles. En N10 se puede anticipar/presentar al nuevo enemigo mediante una aparición, silueta, escena, rastro o acontecimiento narrativo, pero no convertirlo en enemigo combatible dentro de Mundo 1.
-- La regla se aplica a los diez mundos: N10 = clímax del mundo + presentación del enemigo del mundo siguiente. La identidad, diseño, habilidades y papel narrativo de cada enemigo deberán definirse al desarrollar cada mundo, respetando la continuidad y evitando revelar misterios antes de tiempo.
+## Regla narrativa de cierre y escena postcréditos — aprobada por el usuario el 2026-12-05
+- El nivel 10 de cada mundo debe generar el clímax narrativo y resolver o transformar el conflicto del mundo actual. El nuevo enemigo NO participa en el nivel 10 ni en el clímax.
+- Después de completar el mundo y sus créditos/cierre, se presenta una escena postcréditos breve que introduce por primera vez al enemigo que tendrá relevancia en el mundo siguiente.
+- La escena postcréditos funciona como gancho narrativo: deja una intriga, señal o amenaza que conecte con el siguiente mundo, sin interferir en la resolución del mundo que acaba de terminar.
+- Esta regla se aplica a los diez mundos. La identidad, diseño, habilidades y papel narrativo de cada enemigo se definen al desarrollar el mundo correspondiente, respetando la continuidad y evitando revelar misterios antes de tiempo.
+- Excepción de ejecución para Mundo 1: se mantiene intacta la decisión aprobada de que no habrá enemigos vivos combatibles durante sus diez niveles. El enemigo del Mundo 2 solo se presenta en la escena postcréditos, nunca dentro del gameplay ni del clímax del Mundo 1.
 
 ## Próximo paso exacto
 1. Reorganizar los layouts N01–N10 alrededor de las ocho familias, definiendo cómo cada una causa daño y cómo se contrarresta con armas/herramientas y habilidades.
 2. Diseñar la curva de dificultad y el valor estratégico de las ayudas sin volverlas compras forzadas; mantener el incentivo narrativo de descubrir la historia de Firulais.
-3. Diseñar N10 como clímax del Mundo 1 y como presentación narrativa —no combate— del enemigo que tendrá relevancia en Mundo 2.
+3. Diseñar N10 como clímax y cierre del Mundo 1; después, crear una escena postcréditos independiente que presente al enemigo del Mundo 2.
 4. Mantener mecanismos y props narrativos separados; no aumentar las familias de obstáculos. Respetar FM-P01 y la regla de cero enemigos vivos combatibles en Mundo 1.
