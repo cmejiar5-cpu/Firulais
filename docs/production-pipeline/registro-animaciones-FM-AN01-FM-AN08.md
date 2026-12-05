@@ -1,10 +1,11 @@
-# Registro de animaciones FM-AN01 a FM-AN08
+# Registro de animaciones FM-AN01 a FM-AN09
 
 **Fecha:** 2026-12-05  
-**Estado:** ocho clips v1 generados en Google Flow y aprobados expresamente por el usuario. Son pruebas visuales aceptadas; aún no son spritesheets finales ni están integradas al motor.
+**Estado:** nueve clips v1 generados y aprobados expresamente por el usuario. Son pruebas visuales aceptadas; aún no son spritesheets finales ni están integradas al motor.
 
 ## Reglas acordadas
-- FM-P01 es la referencia de identidad visual.
+- FM-P01 es la referencia de identidad visual de Firulais.
+- Respetar las fichas oficiales de todos los personajes; no inventar ni alterar identidades, rasgos o accesorios aprobados.
 - Una cuadrícula general 4×4 de 16 poses guía cada acción; no se generan 16 videos separados.
 - Se usa Google Flow, modo Reference-guided video.
 - Desde FM-AN03 se prefiere fondo chroma-key verde uniforme (#00FF00).
@@ -24,6 +25,7 @@
 | FM-AN06 | Recibir daño | v1 | Aprobada |
 | FM-AN07 | Victoria y celebración | v1 | Aprobada |
 | FM-AN08 | Reposo y espera (idle) | v1 | Aprobada |
+| FM-AN09 | Olfatear y rastrear | v1 | Aprobada |
 
 ## Observaciones por animación
 - **FM-AN01:** primera prueba incluye paisaje campestre; aceptada como prueba v1. En adelante preferir personaje aislado.
@@ -34,6 +36,7 @@
 - **FM-AN06:** impacto caricaturesco, caída/aturdimiento con estrellas y recuperación; sin gore.
 - **FM-AN07:** celebración con salto, confeti/estrellas y pose triunfal.
 - **FM-AN08:** respiración, miradas, orejas, olfateo, sentarse/bostezar y volver a estar de pie. Loop perfecto pendiente de validación.
+- **FM-AN09:** olfatea el suelo, descubre huellas, sigue el rastro, olfatea el aire y vuelve a una postura alerta. Video v1 aprobado expresamente el 2026-12-05. MP4 recibido como adjunto de conversación; binario aún no cargado a GitHub.
 
 ## Pendientes técnicos comunes
 1. Transferir MP4 originales y cuadrículas/ficha fuente al repositorio como binarios.
@@ -46,8 +49,5 @@
 8. Crear spritesheets y metadatos.
 9. Integrar en el motor y probar ciclos, tiempos y rendimiento.
 
-## Próxima animación
-FM-AN09 — Olfatear y rastrear. Propuesta sin generar ni aprobar: bajar hocico, olfatear el suelo, seguir un rastro y avanzar con curiosidad.
-
 ## Nota sobre assets binarios
-Este registro documenta estados y decisiones. No representa que los MP4 adjuntos ya estén almacenados en GitHub. Se deben cargar los archivos binarios reales; nunca crear placeholders que aparenten contener los videos.
+Este registro documenta estados y decisiones. No representa que los MP4 adjuntos ya estén almacenados en GitHub. Se deben cargar los archivos binarios reales; nunca crear placeholders.
