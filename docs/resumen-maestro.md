@@ -14,7 +14,7 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Biblia narrativa v0.1: `docs/historia/biblia-narrativa-maestra.md`.
 - Guion Mundo 1 v0.1: `docs/historia/mundo-01-terminal-guion-completo.md`; introducción cinematográfica, diez niveles, diálogos, pistas progresivas, cierres, ganchos y necesidades visuales.
 - Mapa maestro y layouts laterales v0.1: `docs/game-design/mundo-01-mapa-maestro-y-layouts.md`; conexiones entre diez zonas y un esquema lateral por nivel.
-- Catálogo revisado v0.2: `docs/game-design/mundo-01-catalogo-obstaculos-mecanismos-encuentros.md`; doce obstáculos, nueve mecanismos y tres interacciones de ataque contextual.
+- Catálogo revisado v0.2: `docs/game-design/mundo-01-catalogo-obstaculos-mecanismos-encuentros.md`; doce obstáculos, nueve mecanismos y tres interacciones de ataque contextual. Sin enemigos vivos en Mundo 1 (decisión aprobada).\n- Primer paquete de fichas técnicas v0.1: `docs/game-design/mundo-01-fichas-tecnicas-objetos-obstaculos-01.md`; OB-01 equipaje, OB-02 carrito, OB-03 cajas y AC-01 barrera atacable. Incluye criterios de aceptación y bloque gris N01–N03.
 - Guion y mapas siguen siendo propuestas pendientes de revisión; la regla de combate sin enemigos vivos sí está aprobada.
 - El significado del pañuelo, identidad del silbato, destino C.H., manipulación del registro y verdad de la separación familiar siguen sin decidirse.
 - Guía ambiental: `visual-bible/environment-style-guide.md`; escenarios 3D estilizados/semi-realistas, detalle ambiental, profundidad por capas, luz atmosférica y narrativa ambiental.
