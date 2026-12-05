@@ -1,14 +1,14 @@
 # FM-AN09 — Olfatear y rastrear
 
-**Versión:** storyboard conceptual v1 · **Estado:** propuesta generada para revisión; todavía no aprobada por el usuario ni animada en Google Flow.
+**Versión:** video v1 · **Estado:** APROBADO EXPRESAMENTE POR EL USUARIO.
 
 ## Objetivo
-Animación de exploración en la que Firulais detecta un olor, examina el suelo, identifica un rastro de huellas, lo sigue y localiza una pista.
+Animación de exploración en la que Firulais detecta un olor, examina el suelo, identifica un rastro de huellas, lo sigue y localiza una pista. Esta habilidad puede apoyar la exploración narrativa: encontrar rastros, objetos o indicios relacionados con la búsqueda de Firulais, sin sustituir las acciones de combate.
 
 ## Referencia visual
-- Ficha maestra FM-P01 como fuente de identidad.
-- Cuadrícula general 4×4 (16 poses) generada el 2026-12-05 para revisión.
-- Fondo verde uniforme #00FF00.
+- Ficha maestra FM-P01 como fuente obligatoria de identidad.
+- Cuadrícula general 4×4 (16 poses) como guía de movimiento.
+- Fondo verde uniforme #00FF00 solicitado para facilitar la separación posterior.
 - La cuadrícula es una guía de movimiento, no una spritesheet final.
 
 ## Secuencia de 16 poses
@@ -32,12 +32,12 @@ Animación de exploración en la que Firulais detecta un olor, examina el suelo,
 ## Reglas visuales
 - Mantener la identidad FM-P01: pelaje caramelo, parche oscuro alrededor del mismo ojo, orejas asimétricas, cola peluda curvada y pañuelo rojo triangular con huella negra.
 - Cámara lateral fija, cuerpo completo y escala constante.
-- Fondo chroma-key verde uniforme #00FF00, sin escenario ni sombras proyectadas.
+- Fondo chroma-key verde uniforme #00FF00.
 - No convertir las huellas/símbolos de olor en parte del cuerpo del personaje.
 - Movimiento natural y legible, sin saltos de posición ni deformaciones.
 - La pose final debe enlazar razonablemente con idle o caminar.
 
-## Prompt propuesto para Google Flow (inglés)
+## Prompt utilizado para Google Flow (inglés)
 ```text
 Create one continuous 8-second 3D character animation for the Firulais Manía game. Use the official FM-P01 character reference sheet as the absolute source of truth and the FM-AN09 4x4 storyboard as action guidance.
 
@@ -48,11 +48,23 @@ Animate a natural sniffing and scent-tracking action: begin in an alert standing
 Use a perfectly uniform solid chroma-key green background (#00FF00). No scenery, floor, horizon, props, gradients, textures, cast shadows, text, numbers, labels, grid lines, or storyboard panels. Fixed side-view camera, full character visible at all times, consistent scale and lighting. Do not change Firulais's identity or accessories. No extra characters, no camera cuts, no sudden position jumps, no duplicated limbs, and no anatomy deformation.
 ```
 
-## Criterios de aprobación
-El usuario debe revisar la cuadrícula antes de generar el video. Después de generar en Flow, revisar el clip antes de declararlo aprobado.
+## Aprobación del usuario
+- **Estado:** video v1 aprobado expresamente por el usuario.
+- **Fecha de aprobación registrada:** 2026-12-05.
+- **Archivo recibido en la conversación:** `Dog_sniffing_scent_tracking_anim…_e0f95d38_1080p.mp4`.
+- **Tamaño del archivo recibido:** 2,664,246 bytes.
+- El archivo MP4 fue recibido como adjunto en la conversación. Esta actualización documental no significa que el binario MP4 haya sido cargado al repositorio GitHub.
+- La aprobación corresponde al clip visual v1; no significa que esté convertido a spritesheet, integrado en el motor ni validado como recurso final de gameplay.
+
+## Observaciones técnicas para la siguiente etapa
+- Revisar el fondo y las sombras aparentes antes de retirar el chroma-key.
+- Extraer fotogramas individuales.
+- Verificar canal alfa real y revisar bordes de pelaje, orejas, cola, patas y pañuelo.
+- Normalizar tamaño, escala y pivote; preparar spritesheet y metadatos.
+- Probar la animación dentro del motor antes de declararla lista para juego.
 
 ## Próximos pasos
-1. Obtener aprobación o correcciones de la cuadrícula.
-2. Generar un único clip en Google Flow con el prompt anterior.
-3. Revisar el clip y registrar aprobación explícita.
-4. Conservar MP4 original; luego extraer frames, eliminar verde, verificar alfa real y preparar spritesheet.
+1. Conservar el MP4 original sin sobrescribirlo.
+2. Incorporar el binario original al repositorio cuando se realice la carga de assets.
+3. Extraer y limpiar frames, verificar alfa y crear spritesheet.
+4. Integrar y validar en el motor.
