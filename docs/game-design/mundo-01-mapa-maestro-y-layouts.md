@@ -6,7 +6,7 @@
 **Guía ambiental:** `visual-bible/environment-style-guide.md`.  
 **Formato de juego:** 2.5D lateral; cámara sigue al jugador en el recorrido principal.
 
-> Los diagramas son mapas funcionales de recorrido y ritmo, no arte conceptual final ni planos arquitectónicos a escala. Los enemigos aún no tienen diseños aprobados. Los peligros representados son mecanismos y obstáculos ambientales provisionales.
+> Los diagramas son mapas funcionales de recorrido y ritmo, no arte conceptual final ni planos arquitectónicos a escala. **No habrá enemigos vivos en el Mundo 1 (decisión aprobada por el usuario).** Los peligros representados son mecanismos y obstáculos ambientales; el ataque de Firulais se aplica solo a objetos y mecanismos interactivos.
 
 ---
 
@@ -135,9 +135,10 @@ S ____     ____      _________      ____ I ____ M ____ E
 - **Ruta principal:** pasar por debajo de una estantería, esquivar la caja rodante y llegar a I.
 - **Ruta secundaria:** plataforma superior para observar el patrón antes de cruzar.
 - **Obstáculos:** H caja rodante; rampa inclinada; carritos. El movimiento debe ser predecible.
-- **Pista:** caja de archivo con código parcial T-?7.
+- **Ataque contextual:** barrera de madera debilitada que Firulais rompe con FM-AN04 para abrir el paso. No es un enemigo.
+- **Pista:** caja de archivo con código parcial T-?7; debe quedar intacta y protegida del área de impacto.
 - **Salida:** M libera la rejilla hacia mantenimiento.
-- **Nota:** no añadir enemigo con identidad propia en esta fase; el reto lo sostienen los elementos móviles.
+- **Regla:** no colocar enemigos vivos. El único objetivo de ataque es la barrera de madera interactiva; cajas y documentos narrativos no deben confundirse con objetivos rompibles.
 
 ### FM-M1-N04 — Bajo la terminal
 
