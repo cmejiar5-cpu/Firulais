@@ -7,7 +7,7 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 
 ## Estado real
 - Repositorio: `cmejiar5-cpu/Firulais`, rama `main`.
-- Proyecto en fase de diseño y pruebas visuales; no existe prototipo jugable integrado.
+- Proyecto en fase de diseño; no existe prototipo jugable integrado. El usuario ha indicado que no desea más pruebas visuales ni rondas exploratorias que consuman créditos.
 - Ficha visual FM-P01 establecida.
 - Nueve clips de animación FM-AN01 a FM-AN09 v1 aprobados; los nueve MP4 originales están cargados en `assets/animations/originals/` (30.972.990 bytes). No hay spritesheets finales ni integración.
 - No se han autorizado despliegues ni gastos externos.
@@ -17,8 +17,8 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Catálogo revisado v0.2: `docs/game-design/mundo-01-catalogo-obstaculos-mecanismos-encuentros.md`; doce obstáculos, nueve mecanismos y tres interacciones de ataque contextual. Sin enemigos vivos en Mundo 1 (decisión aprobada).\n- Primer paquete de fichas técnicas v0.2: `docs/game-design/mundo-01-fichas-tecnicas-objetos-obstaculos-01.md`; OB-01 equipaje, OB-02 carrito, OB-03 cajas y AC-01 barrera. Decisiones aprobadas: el carrito empuja ligeramente a Firulais hacia atrás; AC-01 requiere exactamente dos ataques (primero dañada, segundo rota).: `docs/game-design/mundo-01-fichas-tecnicas-objetos-obstaculos-01.md`; OB-01 equipaje, OB-02 carrito, OB-03 cajas y AC-01 barrera atacable. Incluye criterios de aceptación y bloque gris N01–N03.
 - Guion y mapas siguen siendo propuestas pendientes de revisión; la regla de combate sin enemigos vivos sí está aprobada.
 - El significado del pañuelo, identidad del silbato, destino C.H., manipulación del registro y verdad de la separación familiar siguen sin decidirse.
-- Guía ambiental: `visual-bible/environment-style-guide.md`; escenarios 3D estilizados/semi-realistas, detalle ambiental, profundidad por capas, luz atmosférica y narrativa ambiental.
-- No existen todavía fichas aprobadas de obstáculos y mecanismos ni storyboard final.
+- Guía ambiental v0.2: `visual-bible/environment-style-guide.md`; escenarios 3D estilizados/semi-realistas, detalle ambiental, profundidad por capas, luz atmosférica y narrativa ambiental. Dirección visual de props industriales aprobada mediante la lámina aportada por el usuario el 2026-12-05: cinta transportadora, rejilla/compuerta, charco/filtración, tuberías y plataforma móvil.
+- La dirección visual ambiental de la lámina de props industriales está aprobada como estándar. Los objetos individuales aún deben recibir aprobación de diseño final antes de considerarse cerrados. No hay storyboard final.
 
 ## Decisiones aprobadas
 - Nombre de trabajo: Firulais Manía.
@@ -30,7 +30,7 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Cada nivel debe avanzar la historia mediante pista, descubrimiento, cambio de relación, consecuencia o pregunta nueva.
 - **Mundo 1: opción A aprobada por el usuario. No habrá enemigos vivos. Firulais utilizará ataque/ladrido contextual contra objetos, barreras y mecanismos. Esta decisión no define el combate de los mundos posteriores.**
 - Respetar estrictamente fichas oficiales; no inventar ni modificar rasgos de personajes.
-- Referencia de escenarios aprobada como gusto visual, sin copiar activos ni composición.
+- Referencia de escenarios aprobada como dirección visual de producción: usar la lámina “Props Industriales del Terminal Abandonado” como estándar de materiales, iluminación, desgaste, encuadre y calidad, sin copiar activos de terceros.
 - Burropeyo.art es referencia para estudiar introducción y presentación de mundos; no copiar sus personajes, historia, ilustraciones, textos ni elementos distintivos.
 
 ## Ficha FM-P01
@@ -82,9 +82,13 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - No confundir video, storyboard, frames y spritesheet.
 - No iniciar integración final de animaciones antes de validar extracción, alfa y spritesheets.
 
+## Regla de entrega visual acordada el 2026-12-05
+- El usuario solicita avanzar directamente con diseños finales para aprobación, siguiendo la lámina de props industriales que aportó y aprobó.
+- No realizar más rondas de pruebas, variantes exploratorias ni generación de imágenes intermedias para experimentar; evitar consumo innecesario de créditos.
+- Presentar lotes coherentes de diseños completos para aprobación. Distinguir “dirección visual aprobada” de “diseño individual aprobado” y de “asset integrado”.
+- La lámina aprobada fija el estándar visual de los escenarios y props; no autoriza modificar la ficha FM-P01 ni inventar personajes.
+
 ## Próximo paso exacto
-1. Preparar fichas técnicas/visuales de OB-01, OB-02, OB-03 y AC-01 como primer conjunto de prueba, sin personajes enemigos.
-2. Probar el tutorial N01–N03 en bloque gris, incluyendo ataque contextual en N03.
-3. Ajustar el guion y layout de N03 para que el ataque a la barrera sea claro y no destruya la pista T-?7.
-4. Continuar con mecanismos y props narrativos.
-5. Preparar storyboard de introducción y escenas usando FM-P01 sin alterar su diseño.
+1. Desarrollar las fichas finales para aprobación del siguiente lote ya identificado: OB-04 cinta transportadora, OB-05 rejilla/compuerta, OB-06 filtración y charco, OB-07 tuberías de vapor/agua y OB-11 plataforma metálica móvil, siguiendo la lámina aprobada.
+2. Presentar el lote completo para aprobación, con apariencia, función, comportamiento, colisión, señales, variantes y criterios de aceptación; no hacer imágenes de prueba.
+3. Después cerrar el bloque N01–N03 y continuar con los props restantes, mecanismos y storyboard, respetando FM-P01 y la regla de cero enemigos vivos en Mundo 1.
