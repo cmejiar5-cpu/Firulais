@@ -1,5 +1,5 @@
 # Mundo 1 — Primer paquete de fichas técnicas de producción
-## OB-01, OB-02, OB-03 y AC-01 — borrador 0.1
+## OB-01, OB-02, OB-03 y AC-01 — borrador 0.2
 
 **Estado:** especificaciones funcionales iniciales para revisión. No son arte final ni parámetros definitivos de Godot.  
 **Ámbito:** tutoriales y desafíos de FM-M1-N01 a FM-M1-N03.  
@@ -94,9 +94,10 @@ Medidas finales, materiales PBR/estilizados, textura, LOD y collider calibrado.
 
 No persigue a Firulais, no cambia de dirección de forma aleatoria y no acelera para castigar al jugador.
 
-### Colisión y respuesta
+### Colisión y respuesta — decisión aprobada
 - Collider simple que cubre plataforma y carga, no ruedas individuales.
-- Contacto produce bloqueo o retroceso leve; daño solo se decidirá tras pruebas de dificultad.
+- **Al contacto, el carrito empuja ligeramente a Firulais hacia atrás.** No causa daño en esta fase de diseño.
+- El retroceso debe ser breve, controlable y nunca lanzar al jugador a un peligro, fuera de cámara o contra una pared sin salida.
 - Puede saltarse o esperar. Siempre existe una ventana segura de cruce.
 
 ### Señales
@@ -111,7 +112,7 @@ No persigue a Firulais, no cambia de dirección de forma aleatoria y no acelera 
 - No puede encajonar al jugador contra una pared sin salida.
 
 ### Parámetros pendientes
-Velocidad, duración de pausa, distancia, aceleración y respuesta al contacto.
+Velocidad, duración de pausa, distancia, aceleración y magnitud/duración exactas del retroceso. Calibrar después de fijar escala del personaje y controlador.
 
 ---
 
@@ -164,12 +165,12 @@ Velocidad, duración de pausa, distancia, aceleración y respuesta al contacto.
 - La zona atacable debe tener una lectura clara, pero integrada al entorno: madera agrietada, clavos flojos o una tabla deformada.
 - No colocar símbolo parecido al pañuelo ni códigos narrativos en la barrera.
 
-### Interacción
+### Interacción — decisión aprobada: dos ataques
 1. Firulais se acerca a distancia contextual.
 2. La barrera ofrece una señal discreta de que puede romperse (grietas y leve sonido ambiental).
-3. El jugador activa el ataque.
-4. Se reproduce la animación aprobada FM-AN04, sin crear una animación nueva.
-5. La barrera cambia a estado roto y libera el paso.
+3. Primer ataque: se reproduce FM-AN04 y la barrera pasa a estado dañado; aparecen grietas más marcadas y algunas astillas, pero el paso sigue bloqueado.
+4. Segundo ataque: se reproduce FM-AN04 y la barrera pasa a estado roto; las tablas caen fuera del carril y liberan el paso.
+5. No se requiere una animación nueva de Firulais; solo estados/efectos del objeto.
 
 ### Integridad narrativa
 - No puede sustituir ni confundirse con la caja T-?7.
@@ -180,8 +181,8 @@ Velocidad, duración de pausa, distancia, aceleración y respuesta al contacto.
 
 ### Estados
 - **Intacta:** tablas completas con grietas.
-- **Impacto:** breve reacción de vibración/astillas.
-- **Rota:** piezas caídas fuera del carril; el paso queda libre.
+- **Impacto 1 / dañada:** primera respuesta visual, con grietas ampliadas y astillas; barrera aún bloquea.
+- **Impacto 2 / rota:** piezas caídas fuera del carril; el paso queda libre.
 - No requiere regeneración durante el nivel.
 
 ### Feedback
@@ -191,6 +192,8 @@ Velocidad, duración de pausa, distancia, aceleración y respuesta al contacto.
 - Sin explosión, fuego ni efectos mágicos.
 
 ### Criterios de aceptación
+- La barrera requiere exactamente dos ataques válidos para romperse.
+- El estado intermedio tras el primer ataque se distingue claramente del estado intacto y del roto.
 - Se entiende que es un objeto atacable sin texto tutorial largo.
 - FM-AN04 conserva la identidad y silueta oficial de Firulais.
 - La barrera no parece un personaje ni se anima como criatura.
