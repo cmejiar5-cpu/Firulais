@@ -36,10 +36,13 @@
 - **FM-AN06:** impacto caricaturesco, caída/aturdimiento con estrellas y recuperación; sin gore.
 - **FM-AN07:** celebración con salto, confeti/estrellas y pose triunfal.
 - **FM-AN08:** respiración, miradas, orejas, olfateo, sentarse/bostezar y volver a estar de pie. Loop perfecto pendiente de validación.
-- **FM-AN09:** olfatea el suelo, descubre huellas, sigue el rastro, olfatea el aire y vuelve a una postura alerta. Video v1 aprobado expresamente el 2026-12-05. MP4 recibido como adjunto de conversación; binario aún no cargado a GitHub.
+- **FM-AN09:** olfatea el suelo, descubre huellas, sigue el rastro, olfatea el aire y vuelve a una postura alerta. Video v1 aprobado expresamente el 2026-12-05.
+
+## Conservación de fuentes
+Los nueve MP4 originales están localizados como adjuntos de esta conversación. A la fecha de esta actualización, **los binarios todavía no están incorporados a GitHub**. La tabla de tamaños y el estado de conservación están en [estado-produccion-animaciones.md](estado-produccion-animaciones.md). No confundir este registro documental con una carga efectiva de los videos.
 
 ## Pendientes técnicos comunes
-1. Transferir MP4 originales y cuadrículas/ficha fuente al repositorio como binarios.
+1. Incorporar los MP4 originales y las cuadrículas/fichas fuente relevantes al repositorio como binarios reales.
 2. Registrar prompts y parámetros completos de Flow.
 3. Extraer frames individuales.
 4. Eliminar chroma-key y verificar alfa real.
