@@ -393,11 +393,11 @@ En el borde de la hoja se alcanza a leer «C. H.»; no se explica la abreviatura
 - **Michi:** «Entonces habremos recorrido media terminal para nada.»
 - **Firulais:** «¡Qué forma tan bonita de motivar!»
 
-**Acción:** desafío final con:
+**Acción:** desafío final exclusivamente ambiental y mecánico, sin enemigos vivos ni encuentros de combate contra personajes:
 - plataformas y saltos;
-- secuencia de esquiva ante objetos móviles;
+- secuencia de esquiva ante obstáculos móviles;
 - un mecanismo que exige activar dos interruptores;
-- un pequeño encuentro de combate caricaturesco contra una amenaza ambiental o enemigo genérico pendiente de diseño;
+- lectura y contrajuego frente a las familias de obstáculos ambientales;
 - búsqueda olfativa final para encontrar el compartimento oculto.
 
 **Descubrimiento:** el libro contiene una hoja de salida parcialmente conservada. Se puede leer:
@@ -419,11 +419,13 @@ No aparece el nombre de Firulais ni se confirma que él estuviera en ese traslad
 - **Firulais:** «Entonces vamos. Y después buscamos algo de comer.»
 - **Michi:** «En ese orden, por favor.»
 
-Cuando ambos salen de la plataforma, se oye un silbato desde un punto que no se ve. Firulais se detiene. La cámara muestra por un instante una sombra detrás de una ventana alta; no se distingue quién es.
+Cuando ambos salen de la plataforma, la cámara permanece con ellos y con la terminal. No hay aparición, silueta, silbato ni presencia del nuevo enemigo durante el nivel ni durante su clímax.
 
 **Cierre del mundo:** aparece el mapa del Mundo 2 bloqueado parcialmente, con el siguiente destino señalado por una pista relacionada con el mercado. La abreviatura «C. H.» queda en el diario como pregunta abierta, no se interpreta aún.
 
 **Gancho:** investigar el origen del código y la referencia C. H. en el siguiente mundo.
+
+**Escena postcréditos (secuencia independiente):** después de los créditos del Mundo 1, una escena breve presenta por primera vez al enemigo que tendrá relevancia en Mundo 2. No participa en N10 ni modifica el cierre de la terminal. Su identidad, diseño, motivación y habilidades quedan pendientes de un paquete narrativo y visual separado; no asumir que es la figura del silbato.
 
 **Mapa/arte:** plataforma antigua, libro de salidas, compartimento olfativo, mecanismo doble, salida panorámica de la terminal. El cierre debe ofrecer una vista amplia del mundo recorrido y mostrar rutas que antes estaban cerradas.
 
