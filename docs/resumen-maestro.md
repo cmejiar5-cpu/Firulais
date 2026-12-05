@@ -107,8 +107,16 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - Esta regla se aplica a los diez mundos. La identidad, diseño, habilidades y papel narrativo de cada enemigo se definen al desarrollar el mundo correspondiente, respetando la continuidad y evitando revelar misterios antes de tiempo.
 - Excepción de ejecución para Mundo 1: se mantiene intacta la decisión aprobada de que no habrá enemigos vivos combatibles durante sus diez niveles. El enemigo del Mundo 2 solo se presenta en la escena postcréditos, nunca dentro del gameplay ni del clímax del Mundo 1.
 
+## Progresión N01–N10 y postcréditos — propuesta v0.1
+- Nuevo documento: `docs/game-design/mundo-01-progresion-obstaculos-dano-narrativa.md`. Matriz por nivel de familias F1–F8, daño, señales, contrajuego, habilidades/ayudas y función narrativa.
+- La matriz mantiene las ocho familias y distribuye su introducción y combinación progresiva. Todas las amenazas deben avisar y permitir respuesta; no hay daño inevitable.
+- N10 es exclusivamente clímax ambiental/mecánico y cierre del conflicto de la terminal. Elimina cualquier encuentro de combate contra enemigo genérico.
+- La presentación del nuevo enemigo sucede únicamente en una escena postcréditos independiente, después de los créditos. No aparece ni participa en N10. Identidad y diseño quedan pendientes.
+- Se actualizaron `docs/historia/mundo-01-terminal-guion-completo.md` y `docs/game-design/mundo-01-mapa-maestro-y-layouts.md` para separar el clímax y la escena postcréditos.
+- Estado: propuesta v0.1 pendiente de aprobación del usuario; no es gameplay implementado, arte ni assets finales.
+
 ## Próximo paso exacto
-1. Reorganizar los layouts N01–N10 alrededor de las ocho familias, definiendo cómo cada una causa daño y cómo se contrarresta con armas/herramientas y habilidades.
-2. Diseñar la curva de dificultad y el valor estratégico de las ayudas sin volverlas compras forzadas; mantener el incentivo narrativo de descubrir la historia de Firulais.
-3. Diseñar N10 como clímax y cierre del Mundo 1; después, crear una escena postcréditos independiente que presente al enemigo del Mundo 2.
+1. Obtener aprobación o correcciones de la matriz N01–N10 de obstáculos, daño, contrajuego y avance narrativo.
+2. Definir el inventario concreto de ayudas/herramientas sin compras forzadas y preparar fichas técnicas de daño para F1–F8.
+3. Diseñar en un paquete separado la escena postcréditos y el enemigo que será relevante en Mundo 2.
 4. Mantener mecanismos y props narrativos separados; no aumentar las familias de obstáculos. Respetar FM-P01 y la regla de cero enemigos vivos combatibles en Mundo 1.
