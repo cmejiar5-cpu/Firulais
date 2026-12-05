@@ -11,12 +11,13 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Ficha visual FM-P01 establecida.
 - Nueve clips de animación FM-AN01 a FM-AN09 v1 aprobados; los nueve MP4 originales están cargados en `assets/animations/originals/` (30.972.990 bytes). No hay spritesheets finales ni integración.
 - No se han autorizado despliegues ni gastos externos.
-- Biblia narrativa maestra v0.1: `docs/historia/biblia-narrativa-maestra.md`.
-- Guion del Mundo 1 v0.1: `docs/historia/mundo-01-terminal-guion-completo.md`. Incluye introducción cinematográfica, diez niveles con secuencia y diálogos, diez pistas progresivas, cierres, ganchos, necesidades de mapa, zonas, elementos interactivos, audio y criterios de aceptación.
-- Mapa maestro y diez layouts laterales v0.1: `docs/game-design/mundo-01-mapa-maestro-y-layouts.md`. Incluye conexiones entre zonas, diagramas de recorrido de cada nivel, leyenda, ubicación de pistas, mecanismos, peligros y reglas de legibilidad.
-- Guion y mapas son propuestas de trabajo pendientes de revisión/aprobación, no especificaciones finales.
-- El significado del pañuelo, la identidad del silbato, el destino C.H., la manipulación del registro y la verdad de la separación familiar siguen sin decidirse.
-- Guía de escenarios: `visual-bible/environment-style-guide.md`. Registra el estilo ambiental que el usuario indicó que le gusta: entornos 3D estilizados/semi-realistas, detallados, con profundidad por capas, luz atmosférica y narrativa ambiental.
+- Biblia narrativa v0.1: `docs/historia/biblia-narrativa-maestra.md`.
+- Guion Mundo 1 v0.1: `docs/historia/mundo-01-terminal-guion-completo.md`; introducción cinematográfica, diez niveles, diálogos, pistas progresivas, cierres, ganchos y necesidades visuales.
+- Mapa maestro y layouts laterales v0.1: `docs/game-design/mundo-01-mapa-maestro-y-layouts.md`; conexiones entre diez zonas y un esquema lateral por nivel.
+- Catálogo funcional v0.1: `docs/game-design/mundo-01-catalogo-obstaculos-mecanismos-encuentros.md`; doce obstáculos, nueve mecanismos, distribución por nivel, propuesta opcional de un encuentro de entrenamiento y criterios para fichas técnicas/visuales.
+- Guion, mapas y catálogo son propuestas pendientes de revisión/aprobación, no especificaciones finales.
+- El significado del pañuelo, identidad del silbato, destino C.H., manipulación del registro y verdad de la separación familiar siguen sin decidirse.
+- Guía ambiental: `visual-bible/environment-style-guide.md`; escenarios 3D estilizados/semi-realistas, detalle ambiental, profundidad por capas, luz atmosférica y narrativa ambiental.
 - No existen todavía fichas aprobadas de enemigos, obstáculos y mecanismos ni storyboard final.
 
 ## Decisiones aprobadas
@@ -26,37 +27,31 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Desarrollo vertical: completar un mundo modelo antes de escalar.
 - Campaña: 10 mundos × 10 niveles.
 - Combate basado en habilidad; las mejoras amplían opciones, no sustituyen destreza.
-- Cada mundo aporta pistas y desarrolla el misterio sin revelar prematuramente la resolución.
-- **Cada nivel debe avanzar la historia** con una pista, descubrimiento, cambio de relación, consecuencia o pregunta nueva; no puede ser relleno narrativo.
-- Respetar estrictamente las fichas oficiales de personajes. No inventar ni modificar rasgos, anatomía, colores o accesorios.
-- Monetización híbrida como dirección general; campaña completables sin compras reales.
-- Escenarios: usar la referencia de estilo compartida por el usuario como orientación, sin copiar activos ni composición.
-- Burropeyo.art es referencia indicada para estudiar la introducción y la presentación de mundos. No copiar personajes, historia, ilustraciones, textos ni elementos distintivos.
+- Cada nivel debe avanzar la historia mediante pista, descubrimiento, cambio de relación, consecuencia o pregunta nueva.
+- Respetar estrictamente fichas oficiales; no inventar ni modificar rasgos de personajes.
+- Referencia de escenarios aprobada como gusto visual, sin copiar activos ni composición.
+- Burropeyo.art es referencia para estudiar introducción y presentación de mundos; no copiar sus personajes, historia, ilustraciones, textos ni elementos distintivos.
 
 ## Ficha FM-P01
 Perro criollo caramelo dorado, hocico y zonas claras crema, ojos grandes marrones, orejas asimétricas, parche oscuro alrededor de un ojo, pañuelo rojo triangular y cola peluda ligeramente curvada. Cabeza grande y cuerpo compacto. Ficha conceptual; modelo 3D/rig final pendientes.
 
 ## Historia canónica existente
-Firulais parece haber sido abandonado, pero detrás de su separación de su familia hay una historia inesperada. El pañuelo guarda un símbolo misterioso. La investigación conduce a La Casa de las Huellas, vinculada con una noche de tormenta, un traslado de animales y un expediente incompleto. Elenco: Firulais, Michi, Don Guau, Palomo, El Tuerto y Señor del silbato. La resolución no debe revelarse demasiado pronto.
+Firulais parece haber sido abandonado, pero detrás de su separación de su familia hay una historia inesperada. El pañuelo guarda un símbolo misterioso. La investigación conduce a La Casa de las Huellas, vinculada con una noche de tormenta, un traslado de animales y un expediente incompleto. Elenco: Firulais, Michi, Don Guau, Palomo, El Tuerto y Señor del silbato.
 
 ## Mundo 1 — La terminal de los olvidados
-El borrador v0.1 propone que Firulais descubra registros fragmentados de un traslado nocturno de animales durante una tormenta. La secuencia de niveles introduce rastros, código T-17, un manifiesto con marca parecida a la del pañuelo, un silbato lejano, una ruta posiblemente alterada y una hoja parcial con la abreviatura C. H. No se afirma que Firulais estuviera en el traslado ni que C. H. sea definitivamente La Casa de las Huellas. Son propuestas narrativas sujetas a aprobación.
-- N01 El andén silencioso.
-- N02 El olor que no se fue.
-- N03 Cajas fuera de lugar.
-- N04 Bajo la terminal.
-- N05 La gata del archivo.
-- N06 La llave de carga.
-- N07 La marca incompleta.
-- N08 El silbido en la lluvia.
-- N09 Dos pruebas y una contradicción.
-- N10 La última salida.
+El borrador propone registros fragmentados de un traslado nocturno de animales durante una tormenta. Aparecen código T-17, un manifiesto con marca parecida a la del pañuelo, silbato lejano, ruta posiblemente alterada y hoja parcial con C. H. No se afirma que Firulais estuviera en el traslado ni que C. H. sea definitivamente La Casa de las Huellas.
+Niveles: N01 El andén silencioso; N02 El olor que no se fue; N03 Cajas fuera de lugar; N04 Bajo la terminal; N05 La gata del archivo; N06 La llave de carga; N07 La marca incompleta; N08 El silbido en la lluvia; N09 Dos pruebas y una contradicción; N10 La última salida.
 
-### Diseño espacial v0.1
-- Zonas conectadas: andén principal, sala de equipajes, almacén, mantenimiento inferior, archivo auxiliar, patio de servicio, archivo de carga, patio de buses/despacho, sala de investigación y plataforma antigua.
-- El documento de layouts contiene un mapa maestro de conexiones y esquemas laterales N01–N10.
-- Los símbolos del mapa son funciones espaciales, no arte final. Los peligros son ambientales provisionales; no hay enemigos con diseño aprobado.
-- Los mapas deben validarse en bloque gris antes de producir arte detallado.
+### Diseño espacial
+- Zonas: andén principal, sala de equipajes, almacén, mantenimiento inferior, archivo auxiliar, patio de servicio, archivo de carga, patio de buses/despacho, sala de investigación y plataforma antigua.
+- Mapa maestro y esquemas laterales N01–N10 están en el documento de layouts.
+- Símbolos son funciones espaciales, no arte final; deben probarse en bloque gris.
+
+### Obstáculos y mecanismos
+- Catálogo propone 12 obstáculos ambientales (equipaje, carritos, cajas rodantes, cintas, rejillas, charcos, tuberías de vapor/agua, estanterías, corrientes de agua, puertas, plataformas móviles y paneles documentales).
+- Incluye 9 mecanismos de progresión/puzle (palanca, interruptores, caja de herramientas, cerradura T-17, mesa de fragmentos, tablero de despacho, caja de seguridad, doble interruptor y compartimento olfativo).
+- No hay enemigos visualmente aprobados. Se recomienda primero enseñar ataque rompiendo una barrera/objeto y reservar enemigo vivo; como alternativa queda un encuentro de entrenamiento sin identidad visual, sujeto a decisión del usuario.
+- El Tuerto y la figura del silbato no se trasladan al Mundo 1 sin aprobación narrativa expresa.
 
 ## Mundos propuestos
 1. La terminal de los olvidados.
@@ -82,12 +77,12 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - No presentar borradores narrativos o visuales como aprobados.
 - No copiar la obra de Burropeyo.art.
 - No gastar, contratar servicios ni desplegar sin autorización.
-- No confundir video, storyboard, frames y spritesheet: son entregables distintos.
+- No confundir video, storyboard, frames y spritesheet.
 - No iniciar integración final de animaciones antes de validar extracción, alfa y spritesheets.
 
 ## Próximo paso exacto
-1. Revisar con el usuario el guion v0.1 del Mundo 1 y aprobar/corregir el arco y las pistas.
-2. Validar el mapa maestro y los diez layouts; ajustar rutas, dificultad, checkpoints y pistas.
-3. Diseñar fichas técnicas de obstáculos, mecanismos y enemigos (si se requieren) sin inventar diseños de personajes no aprobados.
-4. Preparar storyboard de introducción y escenas.
-5. Actualizar este resumen con decisiones aprobadas; no convertir propuestas en canon sin confirmación.
+1. Revisar el catálogo y decidir si el Mundo 1 enseña combate contra enemigo vivo o solo ataque contextual contra objetos/mecanismos.
+2. Aprobar/corregir obstáculos y mecanismos prioritarios.
+3. Crear fichas visuales/técnicas de los obstáculos seleccionados y probar layouts en bloque gris.
+4. Preparar storyboard de introducción y escenas, usando FM-P01 sin alterar su diseño.
+5. Revisar el arco narrativo y los diez mapas; no convertir propuestas en canon sin confirmación.
