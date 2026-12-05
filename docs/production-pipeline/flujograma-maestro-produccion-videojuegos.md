@@ -145,3 +145,12 @@ Se documentó la habilidad de excavación como movimiento/interacción con posib
 - Storyboard 4×4 de 16 poses generado.
 - Estado: concepto y storyboard preliminar; no son frames finales.
 - Siguiente: separar fotogramas, revisar consistencia y transparencia, y probar si la excavación resulta legible en cámara lateral.
+
+
+### Ejecución FM-AN02 — extracción preliminar
+
+- Storyboard de excavación bajo obstáculo/enemigo: generado.
+- Extracción de 16 celdas: realizada.
+- Lienzo normalizado: 512×384 px por frame.
+- Fondo alfa: no disponible; se conservó blanco para evitar borrar partes del personaje y del corte transversal del terreno.
+- Estado: revisión visual y limpieza pendientes.
