@@ -54,3 +54,18 @@ El usuario pidió que la excavación permita pasar por debajo del suelo de un ob
 - Firulais entra al subsuelo, avanza horizontalmente bajo el obstáculo y emerge al otro lado.
 - La posibilidad de pasar bajo enemigos dependerá del tamaño, tipo y patrón del enemigo; no se aplica automáticamente a jefes ni enemigos no compatibles.
 - La imagen generada es storyboard conceptual, no spritesheet técnica: los paneles aún deben recortarse, limpiarse y revisarse.
+
+
+## Bitácora — extracción preliminar v1
+
+- Se recortaron las 16 celdas de la cuadrícula 4×4 en orden de lectura.
+- Se normalizaron a lienzos de 512×384 px.
+- Se generó hoja de contacto y paquete ZIP.
+- Se conservó fondo blanco: la fuente es storyboard con paneles y numeración, no arte con transparencia alfa.
+- Estado: extracción preliminar para revisión; no es spritesheet lista para juego.
+
+Archivos de trabajo entregados en la conversación:
+- `FM-AN02_frames_extracted_v1.zip`
+- `FM-AN02_contact_sheet_v1.png`
+
+**Siguiente acción:** revisar la hoja de contacto; luego limpiar fondos, paneles y numeración en los recortes sin dañar el personaje ni la sección del túnel.
