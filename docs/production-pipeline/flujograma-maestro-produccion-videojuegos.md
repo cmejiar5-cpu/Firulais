@@ -3,7 +3,7 @@
 **Documento vivo y reutilizable.** Versión 1.0  
 **Proyecto piloto:** Firulais Manía  
 **Proceso piloto:** FM-AN01 — correr y saltar  
-**Estado:** flujo definido; prueba comparativa de herramientas pendiente.
+**Estado:** flujo definido; extracción preliminar de 16 fotogramas realizada; limpieza pendiente.
 
 ## Objetivo
 
@@ -83,13 +83,15 @@ flowchart TD
 | Cuadrícula limpia | Generada, requiere revisión |
 | Transparencia alfa real | No verificada |
 | Comparación Flow / OpenAI / Gemini | Pendiente |
-| Extracción y corrección de frames | Pendiente |
+| Extracción inicial de 16 frames | Realizada, versión preliminar 425×208 px |
+| Limpieza de líneas de cuadrícula y fondo | Pendiente |
+| Transparencia alfa real | No disponible en la fuente; pendiente de limpieza |
 | Spritesheet final | Pendiente |
 | Integración en Godot/PWA | Pendiente |
 
 ### Siguiente acción exacta
 
-Revisar la cuadrícula experimental, recortar sus 16 celdas en archivos individuales y comprobar alineación, escala, continuidad y transparencia. No iniciar todavía la comparación de proveedores hasta tener referencias y requisitos comunes preparados.
+Limpiar los 16 recortes preliminares: retirar líneas de división y fondo sin dañar el contorno; revisar escala, encuadre y continuidad. Después generar referencias limpias para la comparación Flow / OpenAI / Gemini.
 
 ## Plantilla para futuros juegos
 
@@ -102,3 +104,20 @@ Para reutilizar este proceso, crear una copia de este documento y sustituir:
 - criterios de calidad y rendimiento.
 
 Conservar el flujo general y registrar cualquier cambio como una nueva versión del procedimiento.
+
+
+## Bitácora de ejecución — FM-AN01
+
+### Paso completado: extracción preliminar (2026-12-05)
+
+- Se inspeccionó la imagen fuente de 1774×887 px.
+- Se identificaron 16 celdas en orden de lectura.
+- Se generaron 16 recortes PNG individuales normalizados a 425×208 px, manteniendo proporciones mediante ajuste y relleno.
+- Se creó una hoja de contacto para revisión.
+- Se detectó que la fuente no tiene transparencia alfa limpia: el fondo contiene píxeles opacos/semitransparentes.
+- Algunas celdas conservan rastros de las líneas divisorias y requieren limpieza.
+- Resultado: extracción preliminar, NO aprobada para integración en el juego.
+
+**Paquete de trabajo local:** `FM-AN01_frames_extracted_v1.zip` (16 PNG, hoja de contacto y README).
+
+**Siguiente paso exacto:** limpiar fondo y artefactos de cuadrícula de los 16 recortes; verificar canal alfa y consistencia de escala antes de generar la spritesheet.
