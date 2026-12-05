@@ -90,7 +90,8 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 
 ## Sistema consolidado de obstáculos — nueva dirección aprobada para diseño
 - Documento `docs/game-design/mundo-01-sistema-consolidado-8-obstaculos.md`: ocho familias reutilizables para Mundo 1. Agrupa equipaje/carga, carritos, cinta transportadora, rejillas/portones, agua/corrientes, tuberías de vapor/agua, estanterías/carga inestable y plataformas móviles.
-- El diseño debe reutilizar esas familias con mayor frecuencia y combinarlas progresivamente. La intensidad de daño aumenta por exposición, repetición y combinaciones anunciadas, sin daño oculto ni inevitable.
+- Corrección del usuario: todas las familias de obstáculos jugables deben poder causar daño. El reto combina armas/herramientas, habilidad del jugador y poder del obstáculo; las familias se reutilizan y combinan con mayor frecuencia, fuerza y exigencia. Las ayudas deben ser estratégicas y hacer más viable el avance, sin compra forzada. La dificultad sin ayudas aumenta progresivamente. Los peligros mantienen avisos y contrajuego real.
+- Mundo 1 conserva la decisión previa de no incluir enemigos vivos; aquí el poder enemigo corresponde a los obstáculos. En mundos posteriores se podrá diseñar la combinación con enemigos cuando se apruebe.
 - Panel documental pasa a ser prop narrativo/puzle; ME-01 a ME-09 siguen como mecanismos; AC-01 a AC-03 siguen como ataques contextuales contra objetos.
 - Se mantienen las reglas específicas previamente aprobadas para OB-01, OB-02, OB-03C y OB-04.
 
@@ -99,6 +100,6 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - Estado: presentado para aprobación; no se consideran aprobados hasta confirmación expresa del usuario. No se generaron imágenes exploratorias.
 
 ## Próximo paso exacto
-1. Reorganizar los layouts N01–N10 alrededor de las ocho familias consolidadas, asignando frecuencia y progresión de daño.
-2. Mantener mecanismos y props narrativos como categorías separadas; no seguir creando familias de obstáculos adicionales.
-3. Después completar ME-06 a ME-09 y props narrativos, sin generar imágenes de prueba, respetando FM-P01 y la regla de cero enemigos vivos.
+1. Reorganizar los layouts N01–N10 alrededor de las ocho familias, definiendo cómo cada una causa daño y cómo se contrarresta con armas/herramientas y habilidades.
+2. Diseñar la curva de dificultad y el valor estratégico de las ayudas sin volverlas compras forzadas; mantener el incentivo narrativo de descubrir la historia de Firulais.
+3. Mantener mecanismos y props narrativos separados; no aumentar las familias de obstáculos. Respetar FM-P01 y la regla de cero enemigos vivos en Mundo 1.
