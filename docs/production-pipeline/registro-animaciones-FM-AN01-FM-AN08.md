@@ -39,18 +39,17 @@
 - **FM-AN09:** olfatea el suelo, descubre huellas, sigue el rastro, olfatea el aire y vuelve a una postura alerta. Video v1 aprobado expresamente el 2026-12-05.
 
 ## Conservación de fuentes
-Los nueve MP4 originales están localizados como adjuntos de esta conversación. A la fecha de esta actualización, **los binarios todavía no están incorporados a GitHub**. La tabla de tamaños y el estado de conservación están en [estado-produccion-animaciones.md](estado-produccion-animaciones.md). No confundir este registro documental con una carga efectiva de los videos.
+**Verificado en GitHub:** los nueve MP4 originales están cargados en `assets/animations/originals/` de la rama `main`. Se comprobó que hay nueve archivos MP4 y que sus tamaños coinciden con los originales registrados (total: 30.972.990 bytes). El listado y los tamaños por código están en [estado-produccion-animaciones.md](estado-produccion-animaciones.md).
 
 ## Pendientes técnicos comunes
-1. Incorporar los MP4 originales y las cuadrículas/fichas fuente relevantes al repositorio como binarios reales.
-2. Registrar prompts y parámetros completos de Flow.
-3. Extraer frames individuales.
-4. Eliminar chroma-key y verificar alfa real.
-5. Revisar contornos de pelaje, orejas, cola, pañuelo y patas.
-6. Separar efectos (onda sonora, estrellas, confeti) cuando convenga.
-7. Normalizar tamaño, escala, pivote y orientación.
-8. Crear spritesheets y metadatos.
-9. Integrar en el motor y probar ciclos, tiempos y rendimiento.
+1. Conservar las cuadrículas/fichas fuente relevantes y registrar prompts y parámetros completos de Flow.
+2. Extraer frames individuales.
+3. Eliminar chroma-key y verificar alfa real.
+4. Revisar contornos de pelaje, orejas, cola, pañuelo y patas.
+5. Separar efectos (onda sonora, estrellas, confeti) cuando convenga.
+6. Normalizar tamaño, escala, pivote y orientación.
+7. Crear spritesheets y metadatos.
+8. Integrar en el motor y probar ciclos, tiempos y rendimiento.
 
 ## Nota sobre assets binarios
-Este registro documenta estados y decisiones. No representa que los MP4 adjuntos ya estén almacenados en GitHub. Se deben cargar los archivos binarios reales; nunca crear placeholders.
+Los nueve MP4 ya están almacenados como binarios reales en el repositorio; este registro no implica que estén extraídos, limpiados, convertidos en spritesheets ni integrados al juego.
