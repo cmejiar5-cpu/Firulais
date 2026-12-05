@@ -14,11 +14,11 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Biblia narrativa v0.1: `docs/historia/biblia-narrativa-maestra.md`.
 - Guion Mundo 1 v0.1: `docs/historia/mundo-01-terminal-guion-completo.md`; introducción cinematográfica, diez niveles, diálogos, pistas progresivas, cierres, ganchos y necesidades visuales.
 - Mapa maestro y layouts laterales v0.1: `docs/game-design/mundo-01-mapa-maestro-y-layouts.md`; conexiones entre diez zonas y un esquema lateral por nivel.
-- Catálogo funcional v0.1: `docs/game-design/mundo-01-catalogo-obstaculos-mecanismos-encuentros.md`; doce obstáculos, nueve mecanismos, distribución por nivel, propuesta opcional de un encuentro de entrenamiento y criterios para fichas técnicas/visuales.
-- Guion, mapas y catálogo son propuestas pendientes de revisión/aprobación, no especificaciones finales.
+- Catálogo revisado v0.2: `docs/game-design/mundo-01-catalogo-obstaculos-mecanismos-encuentros.md`; doce obstáculos, nueve mecanismos y tres interacciones de ataque contextual.
+- Guion y mapas siguen siendo propuestas pendientes de revisión; la regla de combate sin enemigos vivos sí está aprobada.
 - El significado del pañuelo, identidad del silbato, destino C.H., manipulación del registro y verdad de la separación familiar siguen sin decidirse.
 - Guía ambiental: `visual-bible/environment-style-guide.md`; escenarios 3D estilizados/semi-realistas, detalle ambiental, profundidad por capas, luz atmosférica y narrativa ambiental.
-- No existen todavía fichas aprobadas de enemigos, obstáculos y mecanismos ni storyboard final.
+- No existen todavía fichas aprobadas de obstáculos y mecanismos ni storyboard final.
 
 ## Decisiones aprobadas
 - Nombre de trabajo: Firulais Manía.
@@ -28,6 +28,7 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Campaña: 10 mundos × 10 niveles.
 - Combate basado en habilidad; las mejoras amplían opciones, no sustituyen destreza.
 - Cada nivel debe avanzar la historia mediante pista, descubrimiento, cambio de relación, consecuencia o pregunta nueva.
+- **Mundo 1: opción A aprobada por el usuario. No habrá enemigos vivos. Firulais utilizará ataque/ladrido contextual contra objetos, barreras y mecanismos. Esta decisión no define el combate de los mundos posteriores.**
 - Respetar estrictamente fichas oficiales; no inventar ni modificar rasgos de personajes.
 - Referencia de escenarios aprobada como gusto visual, sin copiar activos ni composición.
 - Burropeyo.art es referencia para estudiar introducción y presentación de mundos; no copiar sus personajes, historia, ilustraciones, textos ni elementos distintivos.
@@ -48,10 +49,11 @@ Niveles: N01 El andén silencioso; N02 El olor que no se fue; N03 Cajas fuera de
 - Símbolos son funciones espaciales, no arte final; deben probarse en bloque gris.
 
 ### Obstáculos y mecanismos
-- Catálogo propone 12 obstáculos ambientales (equipaje, carritos, cajas rodantes, cintas, rejillas, charcos, tuberías de vapor/agua, estanterías, corrientes de agua, puertas, plataformas móviles y paneles documentales).
-- Incluye 9 mecanismos de progresión/puzle (palanca, interruptores, caja de herramientas, cerradura T-17, mesa de fragmentos, tablero de despacho, caja de seguridad, doble interruptor y compartimento olfativo).
-- No hay enemigos visualmente aprobados. Se recomienda primero enseñar ataque rompiendo una barrera/objeto y reservar enemigo vivo; como alternativa queda un encuentro de entrenamiento sin identidad visual, sujeto a decisión del usuario.
-- El Tuerto y la figura del silbato no se trasladan al Mundo 1 sin aprobación narrativa expresa.
+- Catálogo v0.2 propone 12 obstáculos ambientales (equipaje, carritos, cajas rodantes, cintas, rejillas, charcos, tuberías, estanterías, corrientes de agua, puertas, plataformas móviles y paneles documentales).
+- Nueve mecanismos de progresión/puzle: palanca, interruptores, caja de herramientas, cerradura T-17, mesa de fragmentos, tablero de despacho, caja de seguridad, doble interruptor y compartimento olfativo.
+- Ataque contextual sin enemigos vivos: AC-01 barrera de madera debilitada (N03), AC-02 pestillo metálico resonante (N06/N10, opcional) y AC-03 caja de archivo frágil (N03/N07, opcional). Son propuestas funcionales; falta ficha técnica y aprobación.
+- No diseñar ni introducir enemigos vivos en Mundo 1. El Tuerto y la figura del silbato no aparecen como enemigos.
+- Se recomienda enseñar primero el ataque con AC-01 y mantener los documentos/pistas importantes intactos.
 
 ## Mundos propuestos
 1. La terminal de los olvidados.
@@ -81,8 +83,8 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - No iniciar integración final de animaciones antes de validar extracción, alfa y spritesheets.
 
 ## Próximo paso exacto
-1. Revisar el catálogo y decidir si el Mundo 1 enseña combate contra enemigo vivo o solo ataque contextual contra objetos/mecanismos.
-2. Aprobar/corregir obstáculos y mecanismos prioritarios.
-3. Crear fichas visuales/técnicas de los obstáculos seleccionados y probar layouts en bloque gris.
-4. Preparar storyboard de introducción y escenas, usando FM-P01 sin alterar su diseño.
-5. Revisar el arco narrativo y los diez mapas; no convertir propuestas en canon sin confirmación.
+1. Preparar fichas técnicas/visuales de OB-01, OB-02, OB-03 y AC-01 como primer conjunto de prueba, sin personajes enemigos.
+2. Probar el tutorial N01–N03 en bloque gris, incluyendo ataque contextual en N03.
+3. Ajustar el guion y layout de N03 para que el ataque a la barrera sea claro y no destruya la pista T-?7.
+4. Continuar con mecanismos y props narrativos.
+5. Preparar storyboard de introducción y escenas usando FM-P01 sin alterar su diseño.
