@@ -16,28 +16,27 @@
 
 ## Conservación de los videos originales
 
-Los nueve MP4 originales FM-AN01 a FM-AN09 están identificados como adjuntos de esta conversación y se han localizado para su conservación. **A la fecha de esta actualización, todavía no están incorporados como archivos binarios al repositorio GitHub.** Esta documentación no sustituye los videos ni debe interpretarse como confirmación de que se hayan subido.
+**Verificado en GitHub:** los nueve videos MP4 están cargados en `assets/animations/originals/` de la rama `main`. Se comprobó el listado de la carpeta y el tamaño registrado por GitHub para cada archivo.
 
-| Código | Archivo fuente (descripción) | Tamaño original |
+| Código | Archivo almacenado | Tamaño |
 |---|---|---:|
-| FM-AN01 | Video de carrera de Firulais | 2.645.294 bytes |
-| FM-AN02 | Video de excavación y paso bajo obstáculo | 7.514.716 bytes |
-| FM-AN03 | Video de salto | 2.908.133 bytes |
-| FM-AN04 | Video de ladrido/ataque | 2.708.876 bytes |
-| FM-AN05 | Video de esquiva rodando | 3.458.947 bytes |
-| FM-AN06 | Video de recibir daño | 3.268.714 bytes |
-| FM-AN07 | Video de victoria/celebración | 3.288.058 bytes |
-| FM-AN08 | Video de reposo/idle | 2.516.006 bytes |
-| FM-AN09 | Video de olfatear y rastrear | 2.664.246 bytes |
+| FM-AN01 | `Dog_running_animation_sequence_59f71c52_1080p.mp4` | 2.645.294 bytes |
+| FM-AN02 | `Character_digging_underneath_woo…_c869771a_1080p.mp4` | 7.514.716 bytes |
+| FM-AN03 | `Character_jumping_3D_animation_6e1007bc_1080p.mp4` | 2.908.133 bytes |
+| FM-AN04 | `Character_attack_bark_animation_2b218abc_1080p.mp4` | 2.708.876 bytes |
+| FM-AN05 | `FM-AN05-esquiva.mp4` | 3.458.947 bytes |
+| FM-AN06 | `Character_receiving_damage_anima…_cd45c5ff_1080p.mp4` | 3.268.714 bytes |
+| FM-AN07 | `Create_character_victory_celebra…_1893ebc7_1080p.mp4` | 3.288.058 bytes |
+| FM-AN08 | `Create_idle_animation_for_character_43d909de_1080p.mp4` | 2.516.006 bytes |
+| FM-AN09 | `Dog_sniffing_scent_tracking_anim…_e0f95d38_1080p.mp4` | 2.664.246 bytes |
 
-**Total:** 30.972.990 bytes (aprox. 29,54 MiB). Los nombres de destino se definirán de forma uniforme al incorporarlos, conservando íntegros los bytes originales.
+**Total verificado:** 30.972.990 bytes (aprox. 29,54 MiB). Los archivos se conservan en su formato MP4; no se reporta recompresión.
 
 ## Próxima animación
 No se inicia otra animación automáticamente. Primero se debe planificar el uso narrativo y jugable de las acciones pendientes, respetando las fichas oficiales de personajes.
 
 ## Pendientes técnicos comunes
-- Incorporar los nueve MP4 originales al repositorio como binarios reales.
-- Conservar también storyboards, cuadrículas y referencias fuente relevantes sin confundirlos con los clips aprobados.
+- Conservar también storyboards, cuadrículas y referencias fuente relevantes.
 - Registrar prompts y parámetros completos de Flow cuando estén disponibles.
 - Extraer frames individuales.
 - Eliminar chroma-key y comprobar alfa real.
@@ -48,4 +47,4 @@ No se inicia otra animación automáticamente. Primero se debe planificar el uso
 - Integrar en motor y validar ciclos, controles y rendimiento PWA.
 
 ## Alcance del registro
-La aprobación de un clip es aprobación visual de prueba, no integración ni aprobación técnica final. No crear placeholders que aparenten contener los videos.
+La aprobación de un clip es aprobación visual de prueba, no integración ni aprobación técnica final.
