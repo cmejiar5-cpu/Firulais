@@ -14,7 +14,7 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Biblia narrativa v0.1: `docs/historia/biblia-narrativa-maestra.md`.
 - Guion Mundo 1 v0.1: `docs/historia/mundo-01-terminal-guion-completo.md`; introducción cinematográfica, diez niveles, diálogos, pistas progresivas, cierres, ganchos y necesidades visuales.
 - Mapa maestro y layouts laterales v0.1: `docs/game-design/mundo-01-mapa-maestro-y-layouts.md`; conexiones entre diez zonas y un esquema lateral por nivel.
-- Catálogo revisado v0.2: `docs/game-design/mundo-01-catalogo-obstaculos-mecanismos-encuentros.md`; doce obstáculos, nueve mecanismos y tres interacciones de ataque contextual. Sin enemigos vivos en Mundo 1 (decisión aprobada).\n- Primer paquete de fichas técnicas v0.2: `docs/game-design/mundo-01-fichas-tecnicas-objetos-obstaculos-01.md`; OB-01 equipaje, OB-02 carrito, OB-03 cajas y AC-01 barrera. Decisiones aprobadas: el carrito empuja ligeramente a Firulais hacia atrás; AC-01 requiere exactamente dos ataques (primero dañada, segundo rota).: `docs/game-design/mundo-01-fichas-tecnicas-objetos-obstaculos-01.md`; OB-01 equipaje, OB-02 carrito, OB-03 cajas y AC-01 barrera atacable. Incluye criterios de aceptación y bloque gris N01–N03.
+- Catálogo inicial v0.2: `docs/game-design/mundo-01-catalogo-obstaculos-mecanismos-encuentros.md` (referencia histórica; su enfoque de doce obstáculos individuales queda supersedido por la consolidación en ocho familias reutilizables). Sin enemigos vivos en Mundo 1 (decisión aprobada).\n- Primer paquete de fichas técnicas v0.2: `docs/game-design/mundo-01-fichas-tecnicas-objetos-obstaculos-01.md`; OB-01 equipaje, OB-02 carrito, OB-03 cajas y AC-01 barrera. Decisiones aprobadas: el carrito empuja ligeramente a Firulais hacia atrás; AC-01 requiere exactamente dos ataques (primero dañada, segundo rota).: `docs/game-design/mundo-01-fichas-tecnicas-objetos-obstaculos-01.md`; OB-01 equipaje, OB-02 carrito, OB-03 cajas y AC-01 barrera atacable. Incluye criterios de aceptación y bloque gris N01–N03.
 - Guion y mapas siguen siendo propuestas pendientes de revisión; la regla de combate sin enemigos vivos sí está aprobada.
 - El significado del pañuelo, identidad del silbato, destino C.H., manipulación del registro y verdad de la separación familiar siguen sin decidirse.
 - Guía ambiental v0.2: `visual-bible/environment-style-guide.md`; escenarios 3D estilizados/semi-realistas, detalle ambiental, profundidad por capas, luz atmosférica y narrativa ambiental. Dirección visual de props industriales aprobada mediante la lámina aportada por el usuario el 2026-12-05: cinta transportadora, rejilla/compuerta, charco/filtración, tuberías y plataforma móvil.
@@ -88,11 +88,17 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - Presentar lotes coherentes de diseños completos para aprobación. Distinguir “dirección visual aprobada” de “diseño individual aprobado” y de “asset integrado”.
 - La lámina aprobada fija el estándar visual de los escenarios y props; no autoriza modificar la ficha FM-P01 ni inventar personajes.
 
+## Sistema consolidado de obstáculos — nueva dirección aprobada para diseño
+- Documento `docs/game-design/mundo-01-sistema-consolidado-8-obstaculos.md`: ocho familias reutilizables para Mundo 1. Agrupa equipaje/carga, carritos, cinta transportadora, rejillas/portones, agua/corrientes, tuberías de vapor/agua, estanterías/carga inestable y plataformas móviles.
+- El diseño debe reutilizar esas familias con mayor frecuencia y combinarlas progresivamente. La intensidad de daño aumenta por exposición, repetición y combinaciones anunciadas, sin daño oculto ni inevitable.
+- Panel documental pasa a ser prop narrativo/puzle; ME-01 a ME-09 siguen como mecanismos; AC-01 a AC-03 siguen como ataques contextuales contra objetos.
+- Se mantienen las reglas específicas previamente aprobadas para OB-01, OB-02, OB-03C y OB-04.
+
 ## Lote 03 — obstáculos y mecanismos para aprobación
 - Documento `docs/game-design/mundo-01-lote-03-obstaculos-mecanismos.md`: fichas v1.0 de OB-08 estantería inestable, OB-09 corriente superficial de lluvia, OB-10 puerta/portón de embarque, OB-12 panel de rutas/documentos y ME-01 a ME-05 (palanca, interruptores, caja de herramientas, cerradura T-17 y mesa de fragmentos).
 - Estado: presentado para aprobación; no se consideran aprobados hasta confirmación expresa del usuario. No se generaron imágenes exploratorias.
 
 ## Próximo paso exacto
-1. Obtener aprobación o correcciones concretas del lote 03.
-2. Preparar el siguiente paquete final con ME-06 a ME-09 y props narrativos de Mundo 1, sin generar imágenes de prueba.
-3. Cerrar el bloque N01–N03 y continuar con storyboard, respetando FM-P01 y la regla de cero enemigos vivos en Mundo 1.
+1. Reorganizar los layouts N01–N10 alrededor de las ocho familias consolidadas, asignando frecuencia y progresión de daño.
+2. Mantener mecanismos y props narrativos como categorías separadas; no seguir creando familias de obstáculos adicionales.
+3. Después completar ME-06 a ME-09 y props narrativos, sin generar imágenes de prueba, respetando FM-P01 y la regla de cero enemigos vivos.
