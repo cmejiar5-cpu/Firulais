@@ -1,5 +1,5 @@
 # Mundo 1 — Fichas finales para aprobación: props industriales
-## OB-04 a OB-07 y OB-11 — propuesta visual y funcional v1.0
+## OB-04 a OB-07 y OB-11 — diseños v1.1 (OB-04 revisada)
 
 **Estado:** lote presentado para aprobación del usuario. La dirección visual ambiental está aprobada; esta ficha define los diseños concretos propuestos. No equivale a modelos 3D, texturas, colisiones implementadas ni integración en Godot.
 
@@ -16,17 +16,27 @@
 ---
 
 ## OB-04 — Cinta transportadora industrial
-**Ubicación:** N02, sala de equipajes. **Función:** alterar el desplazamiento horizontal y enseñar a leer una superficie móvil.
+**Ubicación:** N02, sala de equipajes. **Estado:** pendiente de aprobación; sustituye la propuesta anterior. **Función:** transportar equipaje y crear una superficie móvil que altera el desplazamiento horizontal.
 
-**Diseño visual:** cinta de equipaje robusta, larga y baja, con estructura de acero verde industrial desgastado. Banda negra de goma segmentada, rodillos metálicos visibles en ambos extremos, motor lateral amarillo con rejilla de ventilación, tornillos grandes y patas ancladas al suelo. Flechas amarillas pintadas sobre el borde indican la dirección. Pintura desconchada, grasa alrededor de rodillos y polvo en las uniones.
+**Referencia visual específica:** usar la cinta que aparece en el panel superior izquierdo de la lámina del usuario “Props Industriales del Terminal Abandonado”. Esta referencia prevalece sobre cualquier interpretación o variación posterior.
 
-**Comportamiento:** apagada, funciona como suelo normal. Activa, desplaza suavemente a Firulais en la dirección de las flechas. Arranque anunciado por vibración del bastidor y motor; la señal visual basta sin audio. No invierte dirección mientras el jugador está encima. Tramos activos y apagados se distinguen por flechas, movimiento de banda y luz piloto.
+**Diseño visual que debe conservarse:**
+- Cinta recta, larga y elevada sobre patas metálicas; no convertirla en una banda ancha empotrada en el piso.
+- Banda negra de goma continua, con rodillo cilíndrico grande y visible en el extremo delantero y el conjunto de retorno en el extremo opuesto.
+- Bastidor lateral de acero pintado verde industrial envejecido, con óxido, pintura saltada, arañazos y grasa alrededor de las piezas móviles.
+- Dos flechas amarillas grandes pintadas directamente sobre el lateral del bastidor, apuntando en el sentido de transporte.
+- Motor eléctrico lateral visible, con carcasa amarilla rectangular y rejilla negra de ventilación; motor auxiliar/caja de transmisión oscura junto al rodillo.
+- Patas y soportes metálicos robustos, atornillados al suelo; mantener el espacio libre bajo la cinta.
+- No añadir barandas, paneles de control, luces piloto, pantallas ni elementos que no aparecen en la referencia. No cambiar la proporción general ni el lenguaje industrial de la imagen.
+- Integración ambiental: terminal de equipajes al fondo, maletas y estructura de estación desenfocadas; el prop se mantiene como protagonista.
 
-**Colisión y reglas:** superficie superior continua; el desplazamiento se suma al control del jugador sin anularlo. Rodillos y bordes no son letales ni absorben al personaje. No colocar pistas que obliguen a leer mientras se mueve.
+**Comportamiento jugable:** la banda se mueve en una sola dirección fija cuando está activa. Apagada, permite caminar normalmente. Activa, transporta suavemente a Firulais en la dirección de las flechas, sin quitarle el control. No invierte dirección mientras el jugador está encima. El encendido se comunica mediante el movimiento visible de la banda y el sonido del motor; no necesita luces añadidas.
 
-**Variantes:** tramo corto; dos tramos separados por suelo fijo; versión apagada decorativa sin colisión.
+**Colisión y reglas:** superficie superior continua y estable; collider independiente del bastidor y los rodillos. Rodillos, motor y soportes no son zonas letales ni absorben al jugador. El espacio bajo la cinta es decorativo/no transitable salvo que el layout autorice expresamente un paso.
 
-**Criterios de aprobación:** se reconoce como cinta de equipaje; dirección evidente antes de pisarla; motor y soportes no invaden el carril de salto.
+**Variantes permitidas:** únicamente cambios de longitud y desgaste manteniendo exactamente la misma construcción, proporciones, materiales, ubicación del motor, flechas y soportes. No crear una variante de diseño.
+
+**Criterios de aprobación:** debe coincidir visualmente con la cinta del panel superior izquierdo de la referencia del usuario; reconocible como transportadora de equipaje; banda, rodillos, flechas, motor amarillo y patas visibles; sin accesorios inventados.
 
 ---
 
