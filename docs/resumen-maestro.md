@@ -9,8 +9,9 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Repositorio propio: `cmejiar5-cpu/Firulais`, rama `main`.
 - Proyecto en fase de diseño y pruebas visuales.
 - Ficha visual FM-P01 establecida.
-- Ocho clips de animación generados con Google Flow y aprobados expresamente por el usuario (FM-AN01 a FM-AN08, v1).
-- No hay aún extracción final de frames, alfa real, spritesheets finales ni integración de animaciones al motor.
+- Nueve clips de animación generados con Google Flow y aprobados expresamente por el usuario (FM-AN01 a FM-AN09, v1).
+- FM-AN09 Olfatear y rastrear fue aprobado el 2026-12-05; el MP4 se recibió como adjunto en la conversación, pero su binario aún no está cargado en GitHub.
+- No hay aún extracción final de frames, spritesheets finales ni integración de las nueve animaciones al motor.
 - No existe prototipo jugable integrado.
 - No se han autorizado despliegues ni gastos externos.
 
@@ -23,6 +24,9 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Campaña: 10 mundos × 10 niveles.
 - Combate híbrido y dificultad progresiva.
 - La habilidad del jugador debe decidir los combates; mejoras amplían opciones, no sustituyen destreza.
+- La aventura narrativa es un pilar: cada mundo aporta pistas y desarrolla el misterio sin revelar prematuramente la resolución.
+- Cada nivel debe avanzar la historia mediante su cierre narrativo, no limitarse a una pantalla de victoria.
+- Respetar estrictamente las fichas oficiales de personajes, empezando por FM-P01. No inventar ni modificar rasgos, anatomía, colores o accesorios establecidos.
 - Monetización híbrida como dirección general; campaña completables sin compras reales.
 - Cosméticos originales; no usar camisetas ni referencias a clubes deportivos reales.
 
@@ -46,13 +50,13 @@ Firulais parece abandonado, pero existe un misterio sobre su separación de su f
 La estructura detallada y los 100 niveles siguen pendientes.
 
 ## Animaciones aprobadas v1
-FM-AN01 Carrera; FM-AN02 Excavación; FM-AN03 Salto; FM-AN04 Ladrido; FM-AN05 Esquiva rodando; FM-AN06 Recibir daño; FM-AN07 Victoria/celebración; FM-AN08 Reposo/espera.
-Consultar `docs/production-pipeline/registro-animaciones-FM-AN01-FM-AN08.md` y documentos individuales.
+FM-AN01 Carrera; FM-AN02 Excavación; FM-AN03 Salto; FM-AN04 Ladrido; FM-AN05 Esquiva rodando; FM-AN06 Recibir daño; FM-AN07 Victoria/celebración; FM-AN08 Reposo/espera; FM-AN09 Olfatear y rastrear.
+Consultar los documentos individuales en `docs/production-pipeline/`.
 
 Las aprobaciones corresponden a clips de prueba visual, no a sprites integrados. Falta transferir MP4 y cuadrículas, extraer frames, eliminar fondo, verificar alfa, crear spritesheets e integrar.
 
 ## Pipeline aprobado
-FM-P01 es fuente visual; una cuadrícula general 4×4 por acción; una generación de video por movimiento; desde FM-AN03 preferencia por fondo chroma-key verde. El verde no es alfa. Conservar originales y versionar iteraciones. Storyboard, video, frames y spritesheet son entregables distintos.
+FM-P01 es fuente visual; una cuadrícula 4×4 por acción; una generación de video por movimiento; desde FM-AN03 preferencia por fondo chroma-key verde. El verde no es alfa. Conservar originales y versionar iteraciones. Storyboard, video, frames y spritesheet son entregables distintos.
 
 ## Tecnología
 PWA como objetivo. Godot 4.x + GDScript + renderer Compatibility es recomendación pendiente de prueba técnica. Exportación web y controles deben validarse en dispositivos reales.
@@ -64,4 +68,4 @@ Modelo híbrido como dirección. Propuesta 30 niveles gratuitos/70 desbloqueable
 No copiar personajes, historia, arte ni mecánicas distintivas de Burro Peyo. No modificar repositorios ajenos. No publicar/desplegar ni contratar servicios sin autorización.
 
 ## Próximo paso
-Preparar FM-AN09 — Olfatear y rastrear: cuadrícula 4×4 y prompt de Flow con fondo verde. Luego generar y solicitar aprobación. En paralelo, cargar al repositorio MP4 y fuentes originales como binarios reales; extraer y limpiar frames después.
+Planificar la estructura narrativa y jugable del primer mundo, La terminal de los olvidados, con cierres narrativos para sus diez niveles y respetando las fichas de personajes. En paralelo, transferir los MP4 y fuentes originales como binarios reales; extraer y limpiar frames después.
