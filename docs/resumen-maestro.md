@@ -88,7 +88,11 @@ Godot 4.x + GDScript + Compatibility renderer es recomendación pendiente de pru
 - Presentar lotes coherentes de diseños completos para aprobación. Distinguir “dirección visual aprobada” de “diseño individual aprobado” y de “asset integrado”.
 - La lámina aprobada fija el estándar visual de los escenarios y props; no autoriza modificar la ficha FM-P01 ni inventar personajes.
 
+## Lote 03 — obstáculos y mecanismos para aprobación
+- Documento `docs/game-design/mundo-01-lote-03-obstaculos-mecanismos.md`: fichas v1.0 de OB-08 estantería inestable, OB-09 corriente superficial de lluvia, OB-10 puerta/portón de embarque, OB-12 panel de rutas/documentos y ME-01 a ME-05 (palanca, interruptores, caja de herramientas, cerradura T-17 y mesa de fragmentos).
+- Estado: presentado para aprobación; no se consideran aprobados hasta confirmación expresa del usuario. No se generaron imágenes exploratorias.
+
 ## Próximo paso exacto
-1. Obtener aprobación explícita de la versión corregida OB-04, que debe seguir fielmente la cinta transportadora de la referencia del usuario.
-2. Preparar el siguiente lote final de props y mecanismos de Mundo 1 siguiendo la misma lámina aprobada; no hacer imágenes de prueba.
+1. Obtener aprobación o correcciones concretas del lote 03.
+2. Preparar el siguiente paquete final con ME-06 a ME-09 y props narrativos de Mundo 1, sin generar imágenes de prueba.
 3. Cerrar el bloque N01–N03 y continuar con storyboard, respetando FM-P01 y la regla de cero enemigos vivos en Mundo 1.
