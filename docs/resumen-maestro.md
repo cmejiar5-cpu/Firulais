@@ -10,7 +10,7 @@ Desarrollar un videojuego de aventura y acción protagonizado por Firulais, con 
 - Proyecto en fase de diseño y pruebas visuales.
 - Ficha visual FM-P01 establecida.
 - Nueve clips de animación generados con Google Flow y aprobados expresamente por el usuario (FM-AN01 a FM-AN09, v1).
-- FM-AN09 Olfatear y rastrear fue aprobado el 2026-12-05; el MP4 se recibió como adjunto en la conversación, pero su binario aún no está cargado en GitHub.
+- **Los nueve MP4 originales ya están cargados y verificados** en `assets/animations/originals/` de GitHub. Total: 30.972.990 bytes.
 - No hay aún extracción final de frames, spritesheets finales ni integración de las nueve animaciones al motor.
 - No existe prototipo jugable integrado.
 - No se han autorizado despliegues ni gastos externos.
@@ -51,9 +51,8 @@ La estructura detallada y los 100 niveles siguen pendientes.
 
 ## Animaciones aprobadas v1
 FM-AN01 Carrera; FM-AN02 Excavación; FM-AN03 Salto; FM-AN04 Ladrido; FM-AN05 Esquiva rodando; FM-AN06 Recibir daño; FM-AN07 Victoria/celebración; FM-AN08 Reposo/espera; FM-AN09 Olfatear y rastrear.
-Consultar los documentos individuales en `docs/production-pipeline/`.
 
-Las aprobaciones corresponden a clips de prueba visual, no a sprites integrados. Falta transferir MP4 y cuadrículas, extraer frames, eliminar fondo, verificar alfa, crear spritesheets e integrar.
+Los nueve MP4 originales están en `assets/animations/originals/`. Consultar los documentos individuales en `docs/production-pipeline/`. Las aprobaciones corresponden a clips de prueba visual, no a sprites integrados. Falta extraer frames, eliminar fondo, verificar alfa, crear spritesheets e integrar.
 
 ## Pipeline aprobado
 FM-P01 es fuente visual; una cuadrícula 4×4 por acción; una generación de video por movimiento; desde FM-AN03 preferencia por fondo chroma-key verde. El verde no es alfa. Conservar originales y versionar iteraciones. Storyboard, video, frames y spritesheet son entregables distintos.
@@ -68,4 +67,4 @@ Modelo híbrido como dirección. Propuesta 30 niveles gratuitos/70 desbloqueable
 No copiar personajes, historia, arte ni mecánicas distintivas de Burro Peyo. No modificar repositorios ajenos. No publicar/desplegar ni contratar servicios sin autorización.
 
 ## Próximo paso
-Planificar la estructura narrativa y jugable del primer mundo, La terminal de los olvidados, con cierres narrativos para sus diez niveles y respetando las fichas de personajes. En paralelo, transferir los MP4 y fuentes originales como binarios reales; extraer y limpiar frames después.
+Planificar la estructura narrativa y jugable del primer mundo, La terminal de los olvidados, con cierres narrativos para sus diez niveles y respetando las fichas de personajes. Con los MP4 originales ya conservados, el siguiente trabajo técnico será extraer y limpiar frames, verificar alfa, crear spritesheets e integrar tras validación.
